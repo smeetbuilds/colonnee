@@ -1,0 +1,59 @@
+name: Generate Aahav Labs Clone
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    if: github.event_name == 'workflow_dispatch' || !contains(github.event.head_commit.message, '[skip clone-generation]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Clone ditto.site
+        run: git clone https://github.com/ion-design/ditto.site.git /tmp/ditto.site
+
+      - name: Install dependencies
+        working-directory: /tmp/ditto.site
+        run: npm install
+
+      - name: Install Playwright Chromium
+        working-directory: /tmp/ditto.site
+        run: npx playwright install --with-deps chromium
+
+      - name: Run clone command
+        working-directory: /tmp/ditto.site
+        run: npm run clone -- https://aahavlabs.in --out=/tmp/aahavlabs-output
+
+      - name: Copy generated output
+        run: |
+          mkdir -p generated-aahavlabs
+          cp -a /tmp/aahavlabs-output/. generated-aahavlabs/
+
+      - name: Commit generated output
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add generated-aahavlabs .github/workflows/generate-aahavlabs-clone.yml
+          if git diff --cached --quiet; then
+            echo "No changes generated."
+            exit 0
+          fi
+          git commit -m "Generate Aahav Labs clone [skip clone-generation]"
+          git push
