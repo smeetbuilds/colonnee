@@ -20,6 +20,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           persist-credentials: true
+          fetch-depth: 0
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -41,19 +42,36 @@ jobs:
         working-directory: /tmp/ditto.site
         run: npm run clone -- https://aahavlabs.in --out=/tmp/aahavlabs-output
 
-      - name: Copy generated output
+      - name: Flatten generated Next.js app into repository root
         run: |
-          mkdir -p generated-aahavlabs
-          cp -a /tmp/aahavlabs-output/. generated-aahavlabs/
+          set -euo pipefail
 
-      - name: Commit generated output
+          APP_DIR="$(find /tmp/aahavlabs-output -type f -name package.json -path '*/app/package.json' -print -quit | xargs -r dirname)"
+          if [ -z "$APP_DIR" ]; then
+            echo "Could not find generated Next.js app folder."
+            find /tmp/aahavlabs-output -maxdepth 5 -print || true
+            exit 1
+          fi
+
+          echo "Generated app found at: $APP_DIR"
+
+          mkdir -p /tmp/flattened-aahavlabs
+          cp -a "$APP_DIR"/. /tmp/flattened-aahavlabs/
+
+          rm -rf generated-aahavlabs .next out dist node_modules
+          rm -rf src public AGENTS.md ARCHITECTURE.md next-env.d.ts next.config.mjs package.json package-lock.json postcss.config.mjs preview.html tsconfig.json
+
+          cp -a /tmp/flattened-aahavlabs/. .
+
+      - name: Commit root-level generated app
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add generated-aahavlabs .github/workflows/generate-aahavlabs-clone.yml
+          git add -A
           if git diff --cached --quiet; then
             echo "No changes generated."
             exit 0
           fi
-          git commit -m "Generate Aahav Labs clone [skip clone-generation]"
+          git commit -m "Generate root-level Aahav Labs app [skip clone-generation]"
           git push
