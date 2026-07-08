@@ -1,0 +1,6 @@
+{
+  "components": true,
+  "framework": "next",
+  "humanizeMode": "tailwind",
+  "reflow": true
+}

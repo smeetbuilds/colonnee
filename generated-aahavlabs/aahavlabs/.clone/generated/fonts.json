@@ -1,0 +1,24 @@
+[
+  {
+    "display": "swap",
+    "family": "Onest",
+    "localPaths": [
+      "/assets/cloned/fonts/30771aad899d.ttf"
+    ],
+    "reason": null,
+    "status": "resolved",
+    "style": "normal",
+    "unicodeRange": null,
+    "weight": "100 900"
+  },
+  {
+    "display": "swap",
+    "family": "webflow-icons",
+    "localPaths": [],
+    "reason": null,
+    "status": "resolved",
+    "style": "normal",
+    "unicodeRange": null,
+    "weight": "400"
+  }
+]

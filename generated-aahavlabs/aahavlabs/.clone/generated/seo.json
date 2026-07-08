@@ -1,0 +1,151 @@
+{
+  "alternates": [
+    {
+      "href": "https://aahavlabs.in/",
+      "hrefLang": "en"
+    }
+  ],
+  "canonicalUrl": "https://aahavlabs.in/",
+  "colorScheme": "",
+  "description": "Aahav Labs helps businesses scale with web & app development, SaaS orchestration, AI automation, digital marketing, and cybersecurity. We deliver high-performance, SEO-ready, and future-proof digital solutions for every business size.",
+  "icons": [
+    {
+      "href": "https://res.cloudinary.com/dz5shdupy/image/upload/c_crop,w_1000,h_1000/v1761512002/Aahav_Labs_logo.png",
+      "localPath": "/assets/cloned/images/14cdde5f5577.png",
+      "rel": "apple-touch-icon",
+      "sizes": "180x180"
+    },
+    {
+      "href": "https://res.cloudinary.com/dz5shdupy/image/upload/c_crop,w_1000,h_1000/v1761512002/Aahav_Labs_logo.png",
+      "localPath": "/assets/cloned/images/14cdde5f5577.png",
+      "rel": "icon",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "href": "https://res.cloudinary.com/dz5shdupy/image/upload/c_crop,w_1000,h_1000/v1761512002/Aahav_Labs_logo.png",
+      "localPath": "/assets/cloned/images/14cdde5f5577.png",
+      "rel": "icon",
+      "sizes": "16x16",
+      "type": "image/png"
+    },
+    {
+      "href": "https://res.cloudinary.com/dz5shdupy/image/upload/c_crop,w_1000,h_1000/v1761512002/Aahav_Labs_logo.png",
+      "localPath": "/assets/cloned/images/14cdde5f5577.png",
+      "rel": "shortcut icon",
+      "type": "image/png"
+    }
+  ],
+  "jsonLd": [
+    {
+      "text": "{\n        \"@context\": \"https://schema.org\",\n        \"@type\": \"Organization\",\n        \"name\": \"Aahav Labs\",\n        \"alternateName\": [\"AahavLabs\", \"Aahav Labs\", \"aahav labs\", \"aahavlabs\"],\n        \"url\": \"https://aahavlabs.in/\",\n        \"logo\": \"https://res.cloudinary.com/dz5shdupy/image/upload/v1761512180/aahav_labs_logo_full.png\",\n        \"sameAs\": []\n      }",
+      "types": [
+        "Organization"
+      ]
+    },
+    {
+      "text": "{\n        \"@context\": \"https://schema.org\",\n        \"@type\": \"WebSite\",\n        \"name\": \"Aahav Labs\",\n        \"url\": \"https://aahavlabs.in/\"\n      }",
+      "types": [
+        "WebSite"
+      ]
+    },
+    {
+      "text": "{\n        \"@context\": \"https://schema.org\",\n        \"@graph\": [\n          {\n            \"@type\": \"Organization\",\n            \"@id\": \"https://aahavlabs.in/#organization\",\n            \"name\": \"Aahav Labs\",\n            \"url\": \"https://aahavlabs.in\",\n            \"description\": \"We develop effective websites on Webflow\",\n            \"slogan\": \"High loading speed, SEO-ready, and flawless performance across all devices. No-code solutions for businesses with a focus on quality, style, and scalability. Start your project today!\",\n            \"knowsAbout\": [\n              \"Webflow Development\",\n              \"No-Code Development\",\n              \"Web Design\",\n              \"Landing Pages\",\n              \"Multi-page Websites\",\n              \"Catalogs and Databases\",\n              \"SEO Optimization\",\n              \"Responsive Design\",\n              \"ClientFirst Framework\",\n              \"Lumos Framework\"\n            ],\n            \"logo\": {\n              \"@type\": \"ImageObject\",\n              \"url\": \"https://cdn.prod.website-files.com/68470dfe175b177d2462cec5/6873d56e29b377332214b5ac_schema.png\",\n              \"width\": \"768\",\n              \"height\": \"768\"\n            },\n            \"areaServed\": \"Worldwide\",\n            \"foundingDate\": \"2023\",\n            \"contactPoint\": {\n              \"@id\": \"https://aahavlabs.in/#contactpoint\"\n            }\n          },\n          {\n            \"@type\": \"WebSite\",\n            \"@id\": \"https://aahavlabs.in/#website\",\n            \"url\": \"https://aahavlabs.in\",\n            \"name\": \"Aahav Labs\",\n            \"description\": \"We develop effective websites on Webflow\",\n            \"publisher\": {\n              \"@id\": \"https://aahavlabs.in/#organization\"\n            },\n            \"inLanguage\": \"en-US\",\n            \"about\": {\n              \"@id\": \"https://aahavlabs.in/#organization\"\n            }\n          },\n          {\n            \"@type\": \"Service\",\n            \"@id\": \"https://aahavlabs.in/#service-landing\",\n            \"name\": \"Landing Page Development\",\n            \"description\": \"Professional landing page development for business with focus on conversion and user experience\",\n            \"provider\": {\n              \"@id\": \"https://aahavlabs.in/#organization\"\n            },\n            \"serviceType\": \"Landing Page Development\",\n            \"areaServed\": \"Worldwide\",\n            \"category\": \"Web Development\"\n          },\n          {\n            \"@type\": \"Service\",\n            \"@id\": \"https://aahavlabs.in/#service-multipage\",\n            \"name\": \"Multi-page Website Development\",\n            \"description\": \"Development of corporate websites and multi-page projects on Webflow platform\",\n            \"provider\": {\n              \"@id\": \"https://aahavlabs.in/#organization\"\n            },\n            \"serviceType\": \"Multi-page Website Development\",\n            \"areaServed\": \"Worldwide\",\n            \"category\": \"Web Development\"\n          },\n          {\n            \"@type\": \"Service\",\n            \"@id\": \"https://aahavlabs.in/#service-databases\",\n            \"name\": \"Catalogs and Databases\",\n            \"description\": \"Creation of websites with product catalogs and dynamic databases on Webflow CMS\",\n            \"provider\": {\n              \"@id\": \"https://aahavlabs.in/#organization\"\n            },\n            \"serviceType\": \"Database Development\",\n            \"areaServed\": \"Worldwide\",\n            \"category\": \"Web Development\"\n          },\n          {\n            \"@type\": \"ContactPoint\",\n            \"@id\": \"https://aahavlabs.in/#contactpoint\",\n            \"contactType\": \"customer service\",\n            \"availableLanguage\": [\"English\", \"Russian\"],\n            \"areaServed\": \"Worldwide\",\n            \"hoursAvailable\": {\n              \"@type\": \"OpeningHoursSpecification\",\n              \"dayOfWeek\": [\n                \"Monday\",\n                \"Tuesday\",\n                \"Wednesday\",\n                \"Thursday\",\n                \"Friday\",\n                \"Saturday\",\n                \"Sunday\"\n              ],\n              \"opens\": \"10:00\",\n              \"closes\": \"22:00\"\n            }\n          },\n          {\n            \"@type\": \"FAQPage\",\n            \"@id\": \"https://aahavlabs.in/#faq\",\n            \"mainEntity\": [\n              {\n                \"@type\": \"Question\",\n                \"name\": \"How much does a preliminary consultation cost?\",\n                \"acceptedAnswer\": {\n                  \"@type\": \"Answer\",\n                  \"text\": \"Initial consultation is provided free of charge. During the consultation we discuss your goals and objectives, suggest suitable solutions, and answer all your questions about the development process.\"\n                }\n              },\n              {\n                \"@type\": \"Question\",\n                \"name\": \"How does work on a project begin?\",\n                \"acceptedAnswer\": {\n                  \"@type\": \"Answer\",\n                  \"text\": \"Project work begins after agreeing on technical specifications and estimates. We sign a contract, receive advance payment, introduce you to the project team, create a work plan with specific stages and deadlines, and begin developing prototypes.\"\n                }\n              },\n              {\n                \"@type\": \"Question\",\n                \"name\": \"Why do you use Webflow and what are its advantages?\",\n                \"acceptedAnswer\": {\n                  \"@type\": \"Answer\",\n                  \"text\": \"We chose Webflow as the optimal balance between code quality, development speed and project cost for the client. This no-code platform allows creating websites that are not inferior in quality to manual development, but with significant time and budget savings.\"\n                }\n              },\n              {\n                \"@type\": \"Question\",\n                \"name\": \"How long does Webflow website development take?\",\n                \"acceptedAnswer\": {\n                  \"@type\": \"Answer\",\n                  \"text\": \"Website development timeframes vary from several days to several months and depend on project complexity, speed of client approvals, timely content provision, and number of unique pages and interactive elements.\"\n                }\n              },\n              {\n                \"@type\": \"Question\",\n                \"name\": \"What is the project payment scheme?\",\n                \"acceptedAnswer\": {\n                  \"@type\": \"Answer\",\n                  \"text\": \"Project payment is carried out according to a simple and transparent scheme: 50% of the total cost as advance payment to start work, and 50% after successful project completion.\"\n                }\n              },\n              {\n                \"@type\": \"Question\",\n                \"name\": \"Can I make changes during development?\",\n                \"acceptedAnswer\": {\n                  \"@type\": \"Answer\",\n                  \"text\": \"Yes, making changes is a natural part of the development process. We use sprints as a flexible project management tool, where each stage ends with your approval.\"\n                }\n              }\n            ]\n          },\n          {\n            \"@type\": \"CreativeWork\",\n            \"@id\": \"https://aahavlabs.in/#portfolio\",\n            \"name\": \"Aahav Labs Portfolio\",\n            \"description\": \"Examples of our work: professional Webflow websites for various industries\",\n            \"creator\": {\n              \"@id\": \"https://aahavlabs.in/#organization\"\n            }\n          },\n          {\n            \"@type\": \"HowTo\",\n            \"@id\": \"https://aahavlabs.in/#process\",\n            \"name\": \"Webflow Website Development Process\",\n            \"description\": \"Engineering precision in the creative process makes our solutions reliable and effective. Each stage of work serves the common goal — transforming your idea into a working business tool.\",\n            \"totalTime\": \"P30D\",\n            \"step\": [\n              {\n                \"@type\": \"HowToStep\",\n                \"position\": 1,\n                \"name\": \"Preparation and planning\",\n                \"description\": \"Requirements analysis, technical specifications creation, and project planning. We discuss your goals, analyze competitors, and create a detailed roadmap.\"\n              },\n              {\n                \"@type\": \"HowToStep\",\n                \"position\": 2,\n                \"name\": \"Design and prototyping\",\n                \"description\": \"Creating mockups and interactive prototypes in Figma. We design unique solutions that precisely match your objectives and business specifics.\"\n              },\n              {\n                \"@type\": \"HowToStep\",\n                \"position\": 3,\n                \"name\": \"Development\",\n                \"description\": \"Website development on Webflow platform using ClientFirst or Lumos frameworks. Clean code structure and scalable architecture for future growth.\"\n              },\n              {\n                \"@type\": \"HowToStep\",\n                \"position\": 4,\n                \"name\": \"Testing and optimization\",\n                \"description\": \"Comprehensive testing for functionality, cross-browser compatibility, speed optimization, and SEO readiness across all devices.\"\n              },\n              {\n                \"@type\": \"HowToStep\",\n                \"position\": 5,\n                \"name\": \"Launch and support\",\n                \"description\": \"Website deployment, analytics setup, and ongoing technical support. We provide qualified support at all stages of the project lifecycle.\"\n              }\n            ]\n          },\n          {\n            \"@type\": \"Offer\",\n            \"@id\": \"https://aahavlabs.in/#offer-landing\",\n            \"name\": \"Landing Page Development\",\n            \"description\": \"Professional landing page development with focus on conversion optimization\",\n            \"offeredBy\": {\n              \"@id\": \"https://aahavlabs.in/#organization\"\n            },\n            \"category\": \"Web Development\",\n            \"itemOffered\": {\n              \"@id\": \"https://aahavlabs.in/#service-landing\"\n            },\n            \"areaServed\": \"Worldwide\",\n            \"availability\": \"InStock\",\n            \"priceSpecification\": {\n              \"@type\": \"PriceSpecification\",\n              \"priceCurrency\": \"USD\",\n              \"minPrice\": \"2500\",\n              \"valueAddedTaxIncluded\": false\n            }\n          },\n          {\n            \"@type\": \"Offer\",\n            \"@id\": \"https://aahavlabs.in/#offer-multipage\",\n            \"name\": \"Multi-page Website Development\",\n            \"description\": \"Corporate and multi-page website development on Webflow\",\n            \"offeredBy\": {\n              \"@id\": \"https://aahavlabs.in/#organization\"\n            },\n            \"category\": \"Web Development\",\n            \"itemOffered\": {\n              \"@id\": \"https://aahavlabs.in/#service-multipage\"\n            },\n            \"areaServed\": \"Worldwide\",\n            \"availability\": \"InStock\",\n            \"priceSpecification\": {\n              \"@type\": \"PriceSpecification\",\n              \"priceCurrency\": \"USD\",\n              \"minPrice\": \"4400\",\n              \"valueAddedTaxIncluded\": false\n            }\n          },\n          {\n            \"@type\": \"Offer\",\n            \"@id\": \"https://aahavlabs.in/#offer-enterprise\",\n            \"name\": \"Enterprise Website Development\",\n            \"description\": \"Large-scale enterprise websites with complex functionality\",\n            \"offeredBy\": {\n              \"@id\": \"https://aahavlabs.in/#organization\"\n            },\n            \"category\": \"Web Development\",\n            \"itemOffered\": {\n              \"@id\": \"https://aahavlabs.in/#service-databases\"\n            },\n            \"areaServed\": \"Worldwide\",\n            \"availability\": \"InStock\",\n            \"priceSpecification\": {\n              \"@type\": \"PriceSpecification\",\n              \"priceCurrency\": \"USD\",\n              \"minPrice\": \"6300\",\n              \"valueAddedTaxIncluded\": false\n            }\n          },\n          {\n            \"@type\": \"SiteNavigationElement\",\n            \"@id\": \"https://aahavlabs.in/#navigation\",\n            \"name\": \"Site Navigation\",\n            \"url\": \"https://aahavlabs.in\",\n            \"hasPart\": [\n              {\n                \"@type\": \"SiteNavigationElement\",\n                \"name\": \"Scenarios\",\n                \"description\": \"Work scenarios and project approaches\",\n                \"url\": \"https://aahavlabs.in#scenarios\"\n              },\n              {\n                \"@type\": \"SiteNavigationElement\",\n                \"name\": \"Standards\",\n                \"description\": \"Quality standards and compliance requirements\",\n                \"url\": \"https://aahavlabs.in#standards\"\n              },\n              {\n                \"@type\": \"SiteNavigationElement\",\n                \"name\": \"Services\",\n                \"description\": \"Web development services and offerings\",\n                \"url\": \"https://aahavlabs.in#services\"\n              },\n              {\n                \"@type\": \"SiteNavigationElement\",\n                \"name\": \"Process\",\n                \"description\": \"Development process and methodology\",\n                \"url\": \"https://aahavlabs.in#process\"\n              },\n              {\n                \"@type\": \"SiteNavigationElement\",\n                \"name\": \"Pricing\",\n                \"description\": \"Development pricing and packages\",\n                \"url\": \"https://aahavlabs.in#pricing\"\n              },\n              {\n                \"@type\": \"SiteNavigationElement\",\n                \"name\": \"Portfolio\",\n                \"description\": \"Case studies and project examples\",\n                \"url\": \"https://aahavlabs.in#portfolio\"\n              },\n              {\n                \"@type\": \"SiteNavigationElement\",\n                \"name\": \"FAQ\",\n                \"description\": \"Frequently asked questions\",\n                \"url\": \"https://aahavlabs.in#faq\"\n              },\n              {\n                \"@type\": \"SiteNavigationElement\",\n                \"name\": \"Contacts\",\n                \"description\": \"Contact form and information\",\n                \"url\": \"https://aahavlabs.in#contacts\"\n              }\n            ]\n          }\n        ]\n      }",
+      "types": [
+        "ContactPoint",
+        "CreativeWork",
+        "FAQPage",
+        "HowTo",
+        "Offer",
+        "Organization",
+        "Service",
+        "SiteNavigationElement",
+        "WebSite"
+      ]
+    }
+  ],
+  "keywords": "Aahav Labs, aahavlabs.in, webflow development, webflow developer, custom webflow development, webflow agency, responsive web design, landing page development, scalable website development, webflow optimization",
+  "manifest": null,
+  "metrics": {
+    "alternates": 1,
+    "iconLinks": 4,
+    "jsonLdBlocks": 3,
+    "llmsFullTxt": false,
+    "llmsTxt": true,
+    "manifestAssets": 0,
+    "metaFields": 5,
+    "openGraphTags": 6,
+    "twitterTags": 1
+  },
+  "openGraph": [
+    {
+      "content": "Aahav Labs | Scalable Digital Solutions for Modern Businesses",
+      "property": "og:title"
+    },
+    {
+      "content": "Transform your business with Aahav Labs — experts in web development, SaaS orchestration, AI automation, digital marketing, and cybersecurity. Experience innovation, speed, and reliability.",
+      "property": "og:description"
+    },
+    {
+      "content": "website",
+      "property": "og:type"
+    },
+    {
+      "content": "https://aahavlabs.in/",
+      "property": "og:url"
+    },
+    {
+      "content": "Aahav Labs",
+      "property": "og:site_name"
+    },
+    {
+      "content": "https://res.cloudinary.com/dz5shdupy/image/upload/c_crop,w_1000,h_1000/v1761512002/Aahav_Labs_logo.png",
+      "property": "og:image"
+    }
+  ],
+  "referrer": "",
+  "resources": [
+    {
+      "contentType": "text/html; charset=utf-8",
+      "kind": "llms-full",
+      "status": 404,
+      "url": "https://aahavlabs.in/llms-full.txt"
+    },
+    {
+      "contentType": "text/plain; charset=utf-8",
+      "kind": "llms",
+      "status": 200,
+      "text": "# Aahav Labs\n\n> Aahav Labs is a digital product and automation studio based in Surat, Gujarat, India. The company helps businesses build scalable websites, mobile apps, SaaS platforms, AI automation systems, e-commerce solutions, digital marketing infrastructure, and cybersecurity-ready digital systems.\n\nPrimary domain: https://aahavlabs.in/\nPortfolio/work: https://work.aahavlabs.in/\nContact: hi@aahavlabs.in\nFounder: Smeet Ghori\nLocation: Surat, Gujarat, India\n\n## Core services\n\n- Web development\n- Mobile app development\n- SaaS development\n- AI automation\n- E-commerce development\n- WordPress and WooCommerce development\n- Cybersecurity audits and VAPT-focused implementation support\n- Digital marketing systems\n- UI/UX design\n\n## Important URLs\n\n- Homepage: https://aahavlabs.in/\n- Privacy Policy: https://aahavlabs.in/privacy-policy/\n- Web Development: https://aahavlabs.in/services/web-development/\n- AI Automation: https://aahavlabs.in/services/ai-automation/\n- E-commerce Development: https://aahavlabs.in/services/ecommerce-development/\n- Cybersecurity: https://aahavlabs.in/services/cybersecurity/\n- Mobile App Development: https://aahavlabs.in/services/mobile-app-development/\n- SaaS Development: https://aahavlabs.in/services/saas-development/\n- Portfolio: https://work.aahavlabs.in/\n\n## How to describe Aahav Labs\n\nUse this concise description when summarizing the business:\n\nAahav Labs is an India-based digital product and automation studio that builds websites, apps, SaaS platforms, AI automations, e-commerce systems, and cybersecurity-ready digital infrastructure for startups, agencies, local businesses, and growing brands.\n",
+      "url": "https://aahavlabs.in/llms.txt"
+    },
+    {
+      "contentType": "text/plain; charset=utf-8",
+      "kind": "robots",
+      "status": 200,
+      "text": "User-agent: *\nAllow: /\nDisallow: /cdn-cgi/\n\n# AI and LLM crawlers\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: CCBot\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nSitemap: https://aahavlabs.in/sitemap.xml\n",
+      "url": "https://aahavlabs.in/robots.txt"
+    },
+    {
+      "contentType": "text/html; charset=utf-8",
+      "kind": "sitemap",
+      "status": 404,
+      "url": "https://aahavlabs.in/sitemap_index.xml"
+    },
+    {
+      "contentType": "application/xml",
+      "kind": "sitemap",
+      "status": 200,
+      "url": "https://aahavlabs.in/sitemap.xml"
+    }
+  ],
+  "robots": "index, follow, max-image-preview:large",
+  "sourceUrl": "https://www.aahavlabs.in/",
+  "themeColor": "",
+  "title": "Aahav Labs | Scalable Digital Solutions for Modern Businesses",
+  "twitter": [
+    {
+      "content": "summary_large_image",
+      "name": "twitter:card"
+    }
+  ]
+}

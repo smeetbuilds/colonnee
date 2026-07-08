@@ -1,0 +1,680 @@
+{
+  "byType": {
+    "button": 4,
+    "heading": 54,
+    "icon": 3,
+    "image": 58,
+    "input": 4,
+    "link": 8,
+    "select": 1,
+    "textarea": 1
+  },
+  "count": 133,
+  "items": [
+    {
+      "cid": "n9",
+      "tag": "a",
+      "type": "link"
+    },
+    {
+      "cid": "n10",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n14",
+      "tag": "a",
+      "type": "link"
+    },
+    {
+      "cid": "n17",
+      "tag": "button",
+      "type": "button"
+    },
+    {
+      "cid": "n36",
+      "tag": "h1",
+      "type": "heading"
+    },
+    {
+      "cid": "n42",
+      "tag": "a",
+      "type": "link"
+    },
+    {
+      "cid": "n59",
+      "tag": "h2",
+      "type": "heading"
+    },
+    {
+      "cid": "n66",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n71",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n73",
+      "tag": "svg",
+      "type": "icon"
+    },
+    {
+      "cid": "n76",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n79",
+      "tag": "a",
+      "type": "link"
+    },
+    {
+      "cid": "n85",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n102",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n107",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n113",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n116",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n123",
+      "tag": "h2",
+      "type": "heading"
+    },
+    {
+      "cid": "n132",
+      "tag": "button",
+      "type": "button"
+    },
+    {
+      "cid": "n133",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n156",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n161",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n164",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n173",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n178",
+      "tag": "h2",
+      "type": "heading"
+    },
+    {
+      "cid": "n184",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n187",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n191",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n194",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n198",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n201",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n205",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n208",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n212",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n215",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n219",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n222",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n229",
+      "tag": "h2",
+      "type": "heading"
+    },
+    {
+      "cid": "n234",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n243",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n245",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n253",
+      "tag": "svg",
+      "type": "image"
+    },
+    {
+      "cid": "n256",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n264",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n271",
+      "tag": "svg",
+      "type": "icon"
+    },
+    {
+      "cid": "n336",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n377",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n383",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n400",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n401",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n402",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n403",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n404",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n405",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n407",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n447",
+      "tag": "h2",
+      "type": "heading"
+    },
+    {
+      "cid": "n457",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n463",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n469",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n475",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n481",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n487",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n493",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n499",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n505",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n511",
+      "tag": "h2",
+      "type": "heading"
+    },
+    {
+      "cid": "n521",
+      "tag": "button",
+      "type": "button"
+    },
+    {
+      "cid": "n522",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n528",
+      "tag": "h2",
+      "type": "heading"
+    },
+    {
+      "cid": "n535",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n537",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n544",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n546",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n554",
+      "tag": "h2",
+      "type": "heading"
+    },
+    {
+      "cid": "n571",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n575",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n578",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n582",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n585",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n589",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n592",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n607",
+      "tag": "h2",
+      "type": "heading"
+    },
+    {
+      "cid": "n618",
+      "tag": "a",
+      "type": "link"
+    },
+    {
+      "cid": "n627",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n638",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n649",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n660",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n667",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n675",
+      "tag": "h2",
+      "type": "heading"
+    },
+    {
+      "cid": "n682",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n685",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n700",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n703",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n717",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n720",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n735",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n738",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n747",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n750",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n759",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n762",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n778",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n781",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n796",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n799",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n819",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n822",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n836",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n839",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n855",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n858",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n876",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n879",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n902",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n905",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n925",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n928",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n943",
+      "tag": "h3",
+      "type": "heading"
+    },
+    {
+      "cid": "n946",
+      "tag": "img",
+      "type": "image"
+    },
+    {
+      "cid": "n973",
+      "tag": "h2",
+      "type": "heading"
+    },
+    {
+      "cid": "n984",
+      "tag": "h2",
+      "type": "heading"
+    },
+    {
+      "cid": "n992",
+      "tag": "input",
+      "type": "input"
+    },
+    {
+      "cid": "n995",
+      "tag": "input",
+      "type": "input"
+    },
+    {
+      "cid": "n998",
+      "tag": "input",
+      "type": "input"
+    },
+    {
+      "cid": "n1001",
+      "tag": "input",
+      "type": "input"
+    },
+    {
+      "cid": "n1004",
+      "tag": "select",
+      "type": "select"
+    },
+    {
+      "cid": "n1013",
+      "tag": "textarea",
+      "type": "textarea"
+    },
+    {
+      "cid": "n1023",
+      "tag": "input",
+      "type": "button"
+    },
+    {
+      "cid": "n1027",
+      "tag": "a",
+      "type": "link"
+    },
+    {
+      "cid": "n1030",
+      "tag": "a",
+      "type": "link"
+    },
+    {
+      "cid": "n1031",
+      "tag": "svg",
+      "type": "icon"
+    },
+    {
+      "cid": "n1039",
+      "tag": "a",
+      "type": "link"
+    },
+    {
+      "cid": "n1040",
+      "tag": "img",
+      "type": "image"
+    }
+  ]
+}

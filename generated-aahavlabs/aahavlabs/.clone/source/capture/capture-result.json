@@ -1,0 +1,1269 @@
+{
+  "assets": [
+    {
+      "bytes": 466,
+      "contentType": "image/png",
+      "status": 200,
+      "storedAs": "89363b79cd40.png",
+      "type": "image",
+      "url": "https://assets.vercel.com/image/upload/front/favicon/vercel/180x180.png",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 4574,
+      "contentType": "image/png",
+      "status": 200,
+      "storedAs": "62d9d5fed5c4.png",
+      "type": "image",
+      "url": "https://avatars.githubusercontent.com/u/54469796?s=200&v=4",
+      "via": [
+        "img[src]",
+        "network"
+      ]
+    },
+    {
+      "bytes": 123348,
+      "contentType": "font/ttf",
+      "status": 200,
+      "storedAs": "30771aad899d.ttf",
+      "type": "font",
+      "url": "https://cdn.prod.website-files.com/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50aa4_Onest-VariableFont_wght.ttf",
+      "via": [
+        "network",
+        "css-url"
+      ]
+    },
+    {
+      "bytes": 893,
+      "contentType": "image/avif",
+      "status": 200,
+      "storedAs": "a0f0d5bcfd1b.avif",
+      "type": "image",
+      "url": "https://cdn.prod.website-files.com/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50aed_icon-bullit.avif",
+      "via": [
+        "network",
+        "css-url"
+      ]
+    },
+    {
+      "bytes": 28786,
+      "contentType": "image/avif",
+      "status": 200,
+      "storedAs": "1819633abaac.avif",
+      "type": "image",
+      "url": "https://cdn.prod.website-files.com/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b65_pricing_image-site-right.avif",
+      "via": [
+        "css-url"
+      ]
+    },
+    {
+      "bytes": 27985,
+      "contentType": "image/avif",
+      "status": 200,
+      "storedAs": "d72e1a02bacd.avif",
+      "type": "image",
+      "url": "https://cdn.prod.website-files.com/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50bcc_pricing_image-site-left.avif",
+      "via": [
+        "css-url"
+      ]
+    },
+    {
+      "bytes": 15086,
+      "contentType": "image/vnd.microsoft.icon",
+      "status": 200,
+      "storedAs": "12a2d8619f50.ico",
+      "type": "image",
+      "url": "https://claude.ai/favicon.ico",
+      "via": [
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 23073,
+      "contentType": "image/png",
+      "status": 200,
+      "storedAs": "efb0506b4ae9.png",
+      "type": "image",
+      "url": "https://clone-canvas.local/0-lfxbf0.png",
+      "via": [
+        "canvas-still"
+      ]
+    },
+    {
+      "bytes": 9662,
+      "contentType": "image/vnd.microsoft.icon",
+      "status": 200,
+      "storedAs": "a9726023f355.ico",
+      "type": "image",
+      "url": "https://codeium.com/favicon.ico",
+      "via": [
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 11068,
+      "contentType": "image/svg+xml",
+      "status": 200,
+      "storedAs": "46ae28cb1f96.svg",
+      "type": "svg",
+      "url": "https://d3e54v103j8qbb.cloudfront.net/img/background-image.svg",
+      "via": [
+        "css-url"
+      ]
+    },
+    {
+      "bytes": 167,
+      "contentType": "image/svg+xml",
+      "status": 200,
+      "storedAs": "b97cd6429c0d.svg",
+      "type": "svg",
+      "url": "https://d3e54v103j8qbb.cloudfront.net/static/custom-checkbox-checkmark.589d534424.svg",
+      "via": [
+        "css-url"
+      ]
+    },
+    {
+      "bytes": 0,
+      "contentType": null,
+      "status": 404,
+      "storedAs": null,
+      "type": "image",
+      "url": "https://elementor.com/favicon.ico",
+      "via": [
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 0,
+      "contentType": null,
+      "status": 522,
+      "storedAs": null,
+      "type": "image",
+      "url": "https://elementor.com/marketing/wp-content/uploads/2024/10/cropped-Element-E-Icon-Pink-on-White-1-192x192.png",
+      "via": [
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 6518,
+      "contentType": "image/x-icon",
+      "status": 200,
+      "storedAs": "3f4e0f34d05d.ico",
+      "type": "image",
+      "url": "https://github.com/favicon.ico",
+      "via": [
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 7645,
+      "contentType": "image/vnd.microsoft.icon",
+      "status": 200,
+      "storedAs": "9cd0a4d1863e.ico",
+      "type": "image",
+      "url": "https://lovable.dev/favicon.ico",
+      "via": [
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 43,
+      "contentType": "image/gif",
+      "status": 200,
+      "storedAs": "ba4ffd994838.gif",
+      "type": "image",
+      "url": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A1008614590%3Ax%3A-3830%3Ay%3A-10170537%3At%3A3813%3Ap%3AAAAA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540161&t=gdpr(14)ti(1)",
+      "via": [
+        "network"
+      ]
+    },
+    {
+      "bytes": 43,
+      "contentType": "image/gif",
+      "status": 200,
+      "storedAs": "a1b7eddaf638.gif",
+      "type": "image",
+      "url": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A1030674005%3Ax%3A-3830%3Ay%3A-10255082%3At%3A3822%3Ap%3AAA1AA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540162&t=gdpr(14)ti(1)",
+      "via": [
+        "network"
+      ]
+    },
+    {
+      "bytes": 43,
+      "contentType": "image/gif",
+      "status": 200,
+      "storedAs": "ed7053b67eda.gif",
+      "type": "image",
+      "url": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A1036888050%3Ax%3A-3830%3Ay%3A-11026558%3At%3A3909%3Ap%3AAA10AA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540171&t=gdpr(14)ti(1)",
+      "via": [
+        "network"
+      ]
+    },
+    {
+      "bytes": 43,
+      "contentType": "image/gif",
+      "status": 200,
+      "storedAs": "40904933364a.gif",
+      "type": "image",
+      "url": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A1070474579%3Ax%3A-3830%3Ay%3A-10942013%3At%3A3899%3Ap%3AAA9AA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540170&t=gdpr(14)ti(1)",
+      "via": [
+        "network"
+      ]
+    },
+    {
+      "bytes": 43,
+      "contentType": "image/gif",
+      "status": 200,
+      "storedAs": "cbfb7d52abe7.gif",
+      "type": "image",
+      "url": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A122182337%3Ax%3A-3830%3Ay%3A-10340949%3At%3A3832%3Ap%3AAA2AA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540163&t=gdpr(14)ti(1)",
+      "via": [
+        "network"
+      ]
+    },
+    {
+      "bytes": 43,
+      "contentType": "image/gif",
+      "status": 200,
+      "storedAs": "1cd84aedab22.gif",
+      "type": "image",
+      "url": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A180461691%3Ax%3A-3830%3Ay%3A-10512681%3At%3A3851%3Ap%3AAA4AA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540165&t=gdpr(14)ti(1)",
+      "via": [
+        "network"
+      ]
+    },
+    {
+      "bytes": 43,
+      "contentType": "image/gif",
+      "status": 200,
+      "storedAs": "f2bf2bc284b2.gif",
+      "type": "image",
+      "url": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A443516620%3Ax%3A-3830%3Ay%3A-10598548%3At%3A3861%3Ap%3AAA5AA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540166&t=gdpr(14)ti(1)",
+      "via": [
+        "network"
+      ]
+    },
+    {
+      "bytes": 43,
+      "contentType": "image/gif",
+      "status": 200,
+      "storedAs": "a509caff71a6.gif",
+      "type": "image",
+      "url": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A488419550%3Ax%3A-3830%3Ay%3A-10684414%3At%3A3870%3Ap%3AAA6AA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540167&t=gdpr(14)ti(1)",
+      "via": [
+        "network"
+      ]
+    },
+    {
+      "bytes": 43,
+      "contentType": "image/gif",
+      "status": 200,
+      "storedAs": "7f6aa88aa960.gif",
+      "type": "image",
+      "url": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A636304070%3Ax%3A-3830%3Ay%3A-11112425%3At%3A3918%3Ap%3AAA11AA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540172&t=gdpr(14)ti(1)",
+      "via": [
+        "network"
+      ]
+    },
+    {
+      "bytes": 43,
+      "contentType": "image/gif",
+      "status": 200,
+      "storedAs": "82f5ee87d9b8.gif",
+      "type": "image",
+      "url": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A725073829%3Ax%3A-3830%3Ay%3A-10856147%3At%3A3889%3Ap%3AAA8AA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540169&t=gdpr(14)ti(1)",
+      "via": [
+        "network"
+      ]
+    },
+    {
+      "bytes": 43,
+      "contentType": "image/gif",
+      "status": 200,
+      "storedAs": "c70bd6641e6e.gif",
+      "type": "image",
+      "url": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A752677088%3Ax%3A-3830%3Ay%3A-11370024%3At%3A3947%3Ap%3AAA14AA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540174&t=gdpr(14)ti(1)",
+      "via": [
+        "network"
+      ]
+    },
+    {
+      "bytes": 43,
+      "contentType": "image/gif",
+      "status": 200,
+      "storedAs": "319e9e714f21.gif",
+      "type": "image",
+      "url": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A835605407%3Ax%3A-3830%3Ay%3A-11284157%3At%3A3937%3Ap%3AAA13AA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540173&t=gdpr(14)ti(1)",
+      "via": [
+        "network"
+      ]
+    },
+    {
+      "bytes": 43,
+      "contentType": "image/gif",
+      "status": 200,
+      "storedAs": "a7c68281b5a6.gif",
+      "type": "image",
+      "url": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A863857099%3Ax%3A-3830%3Ay%3A-10426815%3At%3A3841%3Ap%3AAA3AA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540164&t=gdpr(14)ti(1)",
+      "via": [
+        "network"
+      ]
+    },
+    {
+      "bytes": 43,
+      "contentType": "image/gif",
+      "status": 200,
+      "storedAs": "e090a47d4be9.gif",
+      "type": "image",
+      "url": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A874870028%3Ax%3A-3830%3Ay%3A-11198291%3At%3A3928%3Ap%3AAA12AA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540172&t=gdpr(14)ti(1)",
+      "via": [
+        "network"
+      ]
+    },
+    {
+      "bytes": 43,
+      "contentType": "image/gif",
+      "status": 200,
+      "storedAs": "53c1f70883e9.gif",
+      "type": "image",
+      "url": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A905465390%3Ax%3A-3830%3Ay%3A-10770280%3At%3A3880%3Ap%3AAA7AA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540168&t=gdpr(14)ti(1)",
+      "via": [
+        "network"
+      ]
+    },
+    {
+      "bytes": 43,
+      "contentType": "image/gif",
+      "status": 200,
+      "storedAs": "1d72752994cd.gif",
+      "type": "image",
+      "url": "https://mc.yandex.com/metrika/advert.gif?t=gdpr(14)ti(4)",
+      "via": [
+        "network"
+      ]
+    },
+    {
+      "bytes": 43,
+      "contentType": "image/gif",
+      "status": 200,
+      "storedAs": "4f8d706c3ffe.gif",
+      "type": "image",
+      "url": "https://mc.yandex.com/sync_cookie_image_decide?cid=103306968&scid=4b2c67ed-bdfb-2dd4-ef02-99d5364f030d&token=11086.idY1NASfaReL4xdya1dgOx4hobxhIZiyWr9gZmj2W9PcUD3OcM4UPdTTbzwEKN6sCMW4pj79TyY4NhmrxAhorwKUFoMkDDtDJj5MxdH9b7U%2C.SNu7MWK1BkItqs3bjZs3CfxjMo8%2C",
+      "via": [
+        "network"
+      ]
+    },
+    {
+      "bytes": 43,
+      "contentType": "image/gif",
+      "status": 200,
+      "storedAs": "1275fc903ec1.gif",
+      "type": "image",
+      "url": "https://mc.yandex.com/watch/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&charset=utf-8&hidv2=3846329234051039454&hittoken=1783539781_4254d5dba922aec7fbc9b614169dc013d1bdb2ad7dfe083ca06f4c2b99428a6c&browser-info=nb%3A1%3Acl%3A4324%3Aar%3A1%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Afu%3A0%3Aen%3Autf-8%3Ala%3Aen-US%40posix%3Av%3A2580%3Acn%3A1%3Adp%3A1%3Als%3A398704342932%3Ahid%3A843405150%3Az%3A0%3Ai%3A20260101000034%3Aet%3A1783539810%3Ac%3A1%3Arn%3A736820283%3Arqn%3A2%3Au%3A1783539780142096438%3Aw%3A1280x800%3As%3A1280x800x24%3Ask%3A1%3Awv%3A2%3Aco%3A0%3Antf%3A1%3Aeu%3A2%3Ans%3A1783539775190%3Aadb%3A2%3Arqnl%3A1%3Ast%3A1783539810&t=gdpr(14)clc(0-0-0)rqnt(2)aw(1)rcm(1)csu(0)cdl(na)eco(42018308)prs(2)wss(2)w2s(16)evt(4324)ti(0)&force-urlencoded=1",
+      "via": [
+        "network"
+      ]
+    },
+    {
+      "bytes": 43,
+      "contentType": "image/gif",
+      "status": 200,
+      "storedAs": "a74f743e2580.gif",
+      "type": "image",
+      "url": "https://mc.yandex.com/webvisor/103306968?wv-part=1&wv-check=7425&wv-type=0&wmode=0&wv-hit=843405150&page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&rn=89247775&hidv2=3846329234051039454&browser-info=we%3A1%3Aet%3A1783540172%3Aw%3A1280x800%3Av%3A2580%3Az%3A0%3Ai%3A20260101000636%3Au%3A1783539780142096438%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Ast%3A1783540172&t=gdpr(14)ti(1)",
+      "via": [
+        "network"
+      ]
+    },
+    {
+      "bytes": 43,
+      "contentType": "image/gif",
+      "status": 200,
+      "storedAs": "99255126c267.gif",
+      "type": "image",
+      "url": "https://mc.yandex.com/webvisor/103306968?wv-part=2&wv-check=60431&wv-type=0&wmode=0&wv-hit=843405150&page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&rn=912512757&hidv2=3846329234051039454&browser-info=we%3A1%3Aet%3A1783540203%3Aw%3A1920x1080%3Av%3A2580%3Az%3A0%3Ai%3A20260101000707%3Au%3A1783539780142096438%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Ast%3A1783540203&t=gdpr(14)ti(1)",
+      "via": [
+        "network"
+      ]
+    },
+    {
+      "bytes": 43,
+      "contentType": "image/gif",
+      "status": 200,
+      "storedAs": "12a994a9a5a5.gif",
+      "type": "image",
+      "url": "https://mc.yandex.ru/sync_cookie_image_finish_secondary?cid=103306968&redirect_domain=mc.yandex.com&scid=8694b3ad-d75a-dd37-3d4b-0063df5a5fe1&token=11086.rvAD2Etr7Bsqi3Zfu4vZH1KBLUL66ufWRu9WwWOd-0oJyuN9KRhEbP-8Ti0EIRvX14mbebYALOYx1H2glKHQx5wEMeKry-fkt5TlPnmvsP0CZUrIhOIhe6peb0lF6pkRrxUpVvuRgOag5JLqfTfOlh4K6IJz3VRZV2yxp_0xv-cJHtajih5TYIGfZMGmPd0JiDOAILkp3R85RIjGFoRHrg%2C%2C.8Fzh3zy8SxRmlj3J_BoLhGViGno%2C",
+      "via": [
+        "network"
+      ]
+    },
+    {
+      "bytes": 0,
+      "contentType": null,
+      "status": 404,
+      "storedAs": null,
+      "type": "image",
+      "url": "https://neon.tech/favicon.ico",
+      "via": [
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 0,
+      "contentType": null,
+      "status": 404,
+      "storedAs": null,
+      "type": "image",
+      "url": "https://replit.com/public/icons/apple-touch-icon.png",
+      "via": [
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 239590,
+      "contentType": "image/png",
+      "status": 200,
+      "storedAs": "14cdde5f5577.png",
+      "type": "image",
+      "url": "https://res.cloudinary.com/dz5shdupy/image/upload/c_crop,w_1000,h_1000/v1761512002/Aahav_Labs_logo.png",
+      "via": [
+        "network",
+        "img[src]",
+        "head link[rel=\"apple-touch-icon\"]",
+        "head link[rel=\"icon\"]",
+        "head link[rel=\"shortcut icon\"]"
+      ]
+    },
+    {
+      "bytes": 259509,
+      "contentType": "image/png",
+      "status": 200,
+      "storedAs": "35e7ce65b5ca.png",
+      "type": "image",
+      "url": "https://res.cloudinary.com/dz5shdupy/image/upload/v1761512002/Aahav_Labs_logo.png",
+      "via": [
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 243434,
+      "contentType": "image/png",
+      "status": 200,
+      "storedAs": "4fdd7c0540a8.png",
+      "type": "image",
+      "url": "https://res.cloudinary.com/dz5shdupy/image/upload/v1761512180/aahav_labs_logo_full.png",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 73208,
+      "contentType": "image/png",
+      "status": 200,
+      "storedAs": "4045d16680da.png",
+      "type": "image",
+      "url": "https://res.cloudinary.com/dz5shdupy/image/upload/v1761594346/Contact_Us_aahav_labs.png",
+      "via": [
+        "network",
+        "img[src]",
+        "img[srcset]"
+      ]
+    },
+    {
+      "bytes": 24007,
+      "contentType": "image/png",
+      "status": 200,
+      "storedAs": "c50859739c9a.png",
+      "type": "image",
+      "url": "https://res.cloudinary.com/dz5shdupy/image/upload/v1761597549/aahav_labs_smeet_ghori.png",
+      "via": [
+        "network",
+        "css-url"
+      ]
+    },
+    {
+      "bytes": 1124583,
+      "contentType": "image/png",
+      "status": 200,
+      "storedAs": "2f0e98dfa3e1.png",
+      "type": "image",
+      "url": "https://res.cloudinary.com/dz5shdupy/image/upload/v1761672697/alien-aahav-labs-smeet-ghori.png",
+      "via": [
+        "network",
+        "img[srcset]"
+      ]
+    },
+    {
+      "bytes": 59864,
+      "contentType": "image/png",
+      "status": 200,
+      "storedAs": "736b78c19f3d.png",
+      "type": "image",
+      "url": "https://res.cloudinary.com/dz5shdupy/image/upload/v1761678544/aahav-labs-aahavlabs.png",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 74399,
+      "contentType": "image/png",
+      "status": 200,
+      "storedAs": "77f19505c839.png",
+      "type": "image",
+      "url": "https://res.cloudinary.com/dz5shdupy/image/upload/v1761678620/74777e7e-743f-4270-a7a0-69e8db53f0cb.png",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 72351,
+      "contentType": "image/png",
+      "status": 200,
+      "storedAs": "019024dde9ce.png",
+      "type": "image",
+      "url": "https://res.cloudinary.com/dz5shdupy/image/upload/v1761678624/deb0646b-8cce-4c75-a62b-10947de03e8f.png",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 55082,
+      "contentType": "image/png",
+      "status": 200,
+      "storedAs": "85490146c6c3.png",
+      "type": "image",
+      "url": "https://res.cloudinary.com/dz5shdupy/image/upload/v1761678665/6bbb3d30-b318-4e52-83e4-0bc69278ed56.png",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 79545,
+      "contentType": "image/png",
+      "status": 200,
+      "storedAs": "e641632fd270.png",
+      "type": "image",
+      "url": "https://res.cloudinary.com/dz5shdupy/image/upload/v1761678677/e4118f2b-27ae-4266-9412-21e527134865.png",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 221353,
+      "contentType": "image/png",
+      "status": 200,
+      "storedAs": "67e96b32c97f.png",
+      "type": "image",
+      "url": "https://res.cloudinary.com/dz5shdupy/image/upload/v1761771736/4_qvxoax.png",
+      "via": [
+        "network",
+        "css-url"
+      ]
+    },
+    {
+      "bytes": 593164,
+      "contentType": "image/png",
+      "status": 200,
+      "storedAs": "eefa6be256ab.png",
+      "type": "image",
+      "url": "https://res.cloudinary.com/dz5shdupy/image/upload/v1761771736/5_mp6dqi.png",
+      "via": [
+        "network",
+        "css-url"
+      ]
+    },
+    {
+      "bytes": 121435,
+      "contentType": "image/png",
+      "status": 200,
+      "storedAs": "039d17ac1578.png",
+      "type": "image",
+      "url": "https://res.cloudinary.com/dz5shdupy/image/upload/v1761771736/6_kphg66.png",
+      "via": [
+        "css-url"
+      ]
+    },
+    {
+      "bytes": 117573,
+      "contentType": "image/png",
+      "status": 200,
+      "storedAs": "b42cbc7366fe.png",
+      "type": "image",
+      "url": "https://res.cloudinary.com/dz5shdupy/image/upload/v1761771736/7_clt5gp.png",
+      "via": [
+        "network",
+        "css-url"
+      ]
+    },
+    {
+      "bytes": 84434,
+      "contentType": "image/png",
+      "status": 200,
+      "storedAs": "4d138f2089af.png",
+      "type": "image",
+      "url": "https://s.w.org/images/wmark.png",
+      "via": [
+        "img[src]",
+        "network"
+      ]
+    },
+    {
+      "bytes": 0,
+      "contentType": null,
+      "status": 403,
+      "storedAs": null,
+      "type": "image",
+      "url": "https://static.stackblitz.com/assets/favicon-new-512x512.png",
+      "via": [
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 3822,
+      "contentType": "image/x-icon",
+      "status": 200,
+      "storedAs": "3c8af6206f09.ico",
+      "type": "image",
+      "url": "https://testsprite.com/favicon.ico",
+      "via": [
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 4286,
+      "contentType": "image/x-icon",
+      "status": 200,
+      "storedAs": "8e19b0e065ad.ico",
+      "type": "image",
+      "url": "https://webflow.com/favicon.ico",
+      "via": [
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 1267,
+      "contentType": "image/svg+xml",
+      "status": 200,
+      "storedAs": "f48ed33b7354.svg",
+      "type": "svg",
+      "url": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50aa2_our-work_dialogue-icon.svg",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 1285,
+      "contentType": "image/svg+xml",
+      "status": 200,
+      "storedAs": "501f1249a740.svg",
+      "type": "svg",
+      "url": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50aa5_our-work_solutions-icon.svg",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 792,
+      "contentType": "image/svg+xml",
+      "status": 200,
+      "storedAs": "dbe8952d67d5.svg",
+      "type": "svg",
+      "url": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50aa8_our-work_design-icon.svg",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 5323,
+      "contentType": "image/svg+xml",
+      "status": 200,
+      "storedAs": "7413d7f7a6a8.svg",
+      "type": "svg",
+      "url": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50aad_our-work_partnership-icon.svg",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 769,
+      "contentType": "image/svg+xml",
+      "status": 200,
+      "storedAs": "a57fc084a91c.svg",
+      "type": "svg",
+      "url": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50aae_our-work_timing-icon.svg",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 2489,
+      "contentType": "image/svg+xml",
+      "status": 200,
+      "storedAs": "c5dee61a40a3.svg",
+      "type": "svg",
+      "url": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50ab4_additional-services_icon-domain.svg",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 951,
+      "contentType": "image/svg+xml",
+      "status": 200,
+      "storedAs": "5208ef546510.svg",
+      "type": "svg",
+      "url": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50ab5_our-work_scalability-icon.svg",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 1984,
+      "contentType": "image/svg+xml",
+      "status": 200,
+      "storedAs": "8b3dd4522475.svg",
+      "type": "svg",
+      "url": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50ab8_icon-question.svg",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 1300,
+      "contentType": "image/svg+xml",
+      "status": 200,
+      "storedAs": "f46e59fad19b.svg",
+      "type": "svg",
+      "url": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50ac7_frameworks_icon-finsweet.svg",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 412,
+      "contentType": "image/svg+xml",
+      "status": 200,
+      "storedAs": "e808d5ad0f99.svg",
+      "type": "svg",
+      "url": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50acd_frameworks_icon-lumos.svg",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 4843,
+      "contentType": "image/svg+xml",
+      "status": 200,
+      "storedAs": "faca4e35f0f0.svg",
+      "type": "svg",
+      "url": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50aef_icon-resize.svg",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 3985,
+      "contentType": "image/avif",
+      "status": 200,
+      "storedAs": "c1b2946f2457.avif",
+      "type": "image",
+      "url": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50af3_redesign_image.avif",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 757,
+      "contentType": "image/svg+xml",
+      "status": 200,
+      "storedAs": "f6785bc0b062.svg",
+      "type": "svg",
+      "url": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b0b_icon-search.svg",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 1254,
+      "contentType": "image/svg+xml",
+      "status": 200,
+      "storedAs": "8d9d15ce853b.svg",
+      "type": "svg",
+      "url": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b0c_icon-copy.svg",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 310,
+      "contentType": "image/svg+xml",
+      "status": 200,
+      "storedAs": "d9a5a5dd67d9.svg",
+      "type": "svg",
+      "url": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b32_icon-cross.svg",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 2654,
+      "contentType": "image/svg+xml",
+      "status": 200,
+      "storedAs": "1160b8205d43.svg",
+      "type": "svg",
+      "url": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b34_additional-services_icon-admin.svg",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 1620,
+      "contentType": "image/svg+xml",
+      "status": 200,
+      "storedAs": "210eda0f7bd6.svg",
+      "type": "svg",
+      "url": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b35_additional-services_icon-ab.svg",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 860,
+      "contentType": "image/svg+xml",
+      "status": 200,
+      "storedAs": "6a95f23c3923.svg",
+      "type": "svg",
+      "url": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b37_additional-services_icon-analytics.svg",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 523,
+      "contentType": "image/svg+xml",
+      "status": 200,
+      "storedAs": "4a1f0aa24cf2.svg",
+      "type": "svg",
+      "url": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b38_additional-services_icon-mail.svg",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 833,
+      "contentType": "image/svg+xml",
+      "status": 200,
+      "storedAs": "d5cd167d3bf6.svg",
+      "type": "svg",
+      "url": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b39_additional-services_icon-consulting.svg",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 754,
+      "contentType": "image/svg+xml",
+      "status": 200,
+      "storedAs": "dfa31135b010.svg",
+      "type": "svg",
+      "url": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b3c_additional-services_icon-seo.svg",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 1147,
+      "contentType": "image/svg+xml",
+      "status": 200,
+      "storedAs": "f1f5283fd884.svg",
+      "type": "svg",
+      "url": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b3d_additional-services_icon-automation.svg",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 666,
+      "contentType": "image/svg+xml",
+      "status": 200,
+      "storedAs": "3988d341ae0f.svg",
+      "type": "svg",
+      "url": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b3e_additional-services_icon-services.svg",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 400,
+      "contentType": "image/svg+xml",
+      "status": 200,
+      "storedAs": "6d4ec8d95ccc.svg",
+      "type": "svg",
+      "url": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b63_icon-arrow.svg",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 7322,
+      "contentType": "image/avif",
+      "status": 200,
+      "storedAs": "5cf9451d7a17.avif",
+      "type": "image",
+      "url": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b64_standarts_icon-law.avif",
+      "via": [
+        "network",
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 0,
+      "contentType": null,
+      "status": 403,
+      "storedAs": null,
+      "type": "svg",
+      "url": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b83_Aahav-logo-bottom.svg",
+      "via": [
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 0,
+      "contentType": null,
+      "status": 403,
+      "storedAs": null,
+      "type": "svg",
+      "url": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b85_Aahav-logo-top.svg",
+      "via": [
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 115818,
+      "contentType": "image/vnd.microsoft.icon",
+      "status": 200,
+      "storedAs": "633b3f972aa0.ico",
+      "type": "image",
+      "url": "https://www.cursor.com/favicon.ico",
+      "via": [
+        "img[src]"
+      ]
+    },
+    {
+      "bytes": 0,
+      "contentType": null,
+      "status": 404,
+      "storedAs": null,
+      "type": "image",
+      "url": "https://www.framer.com/images/favicons/favicon-196x196.png",
+      "via": [
+        "img[src]"
+      ]
+    }
+  ],
+  "breakpoints": [
+    448,
+    465,
+    592,
+    756,
+    848,
+    984,
+    1072
+  ],
+  "capturedAt": "2026-07-08T19:52:14.263Z",
+  "cssTexts": [],
+  "deterministicEnv": {
+    "epochMs": 1767225600000,
+    "seed": 2654435769
+  },
+  "dismissal": {
+    "blocking": false,
+    "dismissed": [
+      "text:accept all"
+    ],
+    "overlaysRemaining": 0,
+    "removed": 0,
+    "videoStills": 0
+  },
+  "fontFaces": [
+    {
+      "display": "swap",
+      "family": "Onest",
+      "src": "url(\"https://cdn.prod.website-files.com/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50aa4_Onest-VariableFont_wght.ttf\") format(\"truetype\")",
+      "style": "normal",
+      "weight": "100 900"
+    },
+    {
+      "family": "webflow-icons",
+      "src": "url(\"data:application/x-font-ttf;charset=utf-8;base64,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\") format(\"truetype\")",
+      "style": "normal",
+      "weight": "400"
+    }
+  ],
+  "interaction": {
+    "candidates": 154,
+    "focus": {
+      "400": {
+        "outlineColor": "rgb(16, 16, 16)",
+        "outlineStyle": "auto",
+        "outlineWidth": "5px"
+      },
+      "1322": {
+        "borderBottomColor": "rgb(56, 152, 236)",
+        "borderBottomWidth": "0px",
+        "borderLeftColor": "rgb(56, 152, 236)",
+        "borderLeftWidth": "0px",
+        "borderRightColor": "rgb(56, 152, 236)",
+        "borderRightWidth": "0px",
+        "borderTopColor": "rgb(56, 152, 236)",
+        "borderTopWidth": "0px",
+        "transform": "matrix(1.001, 0, 0, 1.001, 0, 0)"
+      },
+      "1325": {
+        "borderBottomColor": "rgb(56, 152, 236)",
+        "borderBottomWidth": "0px",
+        "borderLeftColor": "rgb(56, 152, 236)",
+        "borderLeftWidth": "0px",
+        "borderRightColor": "rgb(56, 152, 236)",
+        "borderRightWidth": "0px",
+        "borderTopColor": "rgb(56, 152, 236)",
+        "borderTopWidth": "0px",
+        "transform": "matrix(1.001, 0, 0, 1.001, 0, 0)"
+      },
+      "1328": {
+        "borderBottomColor": "rgb(56, 152, 236)",
+        "borderBottomWidth": "0px",
+        "borderLeftColor": "rgb(56, 152, 236)",
+        "borderLeftWidth": "0px",
+        "borderRightColor": "rgb(56, 152, 236)",
+        "borderRightWidth": "0px",
+        "borderTopColor": "rgb(56, 152, 236)",
+        "borderTopWidth": "0px",
+        "transform": "matrix(1.001, 0, 0, 1.001, 0, 0)"
+      },
+      "1331": {
+        "borderBottomColor": "rgb(56, 152, 236)",
+        "borderBottomWidth": "0px",
+        "borderLeftColor": "rgb(56, 152, 236)",
+        "borderLeftWidth": "0px",
+        "borderRightColor": "rgb(56, 152, 236)",
+        "borderRightWidth": "0px",
+        "borderTopColor": "rgb(56, 152, 236)",
+        "borderTopWidth": "0px",
+        "transform": "matrix(1.001, 0, 0, 1.001, 0, 0)"
+      },
+      "1334": {
+        "borderBottomColor": "rgb(56, 152, 236)",
+        "borderBottomWidth": "0px",
+        "borderLeftColor": "rgb(56, 152, 236)",
+        "borderLeftWidth": "0px",
+        "borderRightColor": "rgb(56, 152, 236)",
+        "borderRightWidth": "0px",
+        "borderTopColor": "rgb(56, 152, 236)",
+        "borderTopWidth": "0px"
+      },
+      "1343": {
+        "borderBottomColor": "rgb(56, 152, 236)",
+        "borderBottomWidth": "0px",
+        "borderLeftColor": "rgb(56, 152, 236)",
+        "borderLeftWidth": "0px",
+        "borderRightColor": "rgb(56, 152, 236)",
+        "borderRightWidth": "0px",
+        "borderTopColor": "rgb(56, 152, 236)",
+        "borderTopWidth": "0px",
+        "transform": "matrix(1.001, 0, 0, 1.001, 0, 0)"
+      },
+      "1348": {
+        "transform": "matrix(1.001, 0, 0, 1.001, 0, 0)"
+      },
+      "1354": {
+        "transform": "matrix(1.001, 0, 0, 1.001, 0, 0)"
+      },
+      "1362": {
+        "outlineColor": "rgb(16, 16, 16)",
+        "outlineStyle": "auto",
+        "outlineWidth": "5px"
+      },
+      "1363": {
+        "outlineColor": "rgb(16, 16, 16)",
+        "outlineStyle": "auto",
+        "outlineWidth": "5px"
+      },
+      "1375": {
+        "boxShadow": "rgba(255, 255, 255, 0.05) 0.999493px 0.999493px 1.00051px 0px inset, rgba(0, 0, 0, 0) 0.000380449px 0.000380449px 0.000634081px 0px inset, rgba(255, 255, 255, 0) 0.000126816px 0.000126816px 0.000126816px 0px inset"
+      }
+    },
+    "hover": {
+      "111": {
+        "boxShadow": "rgba(0, 0, 0, 0.25) -2.9995px -2.9995px 4.9995px 0px inset, rgba(0, 0, 0, 0.25) 2.99963px 2.99963px 4.99938px 0px inset, rgba(255, 255, 255, 0.05) 0.999876px 0.999876px 0.999876px 0px inset"
+      },
+      "116": {
+        "boxShadow": "rgba(0, 0, 0, 0.25) -2.99951px -2.99951px 4.99951px 0px inset, rgba(0, 0, 0, 0.25) 2.99963px 2.99963px 4.99939px 0px inset, rgba(255, 255, 255, 0.05) 0.999878px 0.999878px 0.999878px 0px inset"
+      },
+      "119": {
+        "boxShadow": "rgba(0, 0, 0, 0.25) -2.99951px -2.99951px 4.99951px 0px inset, rgba(0, 0, 0, 0.25) 2.99963px 2.99963px 4.99939px 0px inset, rgba(255, 255, 255, 0.05) 0.999878px 0.999878px 0.999878px 0px inset"
+      },
+      "172": {
+        "boxShadow": "rgba(0, 0, 0, 0.25) -2.9995px -2.9995px 4.9995px 0px inset, rgba(0, 0, 0, 0.25) 2.99963px 2.99963px 4.99938px 0px inset, rgba(255, 255, 255, 0.05) 0.999876px 0.999876px 0.999876px 0px inset"
+      },
+      "214": {
+        "boxShadow": "rgba(0, 0, 0, 0.25) -3px -3px 5px 0px inset, rgba(0, 0, 0, 0.25) 3px 3px 5px 0px inset, rgba(255, 255, 255, 0.05) 1px 1px 1px 0px inset"
+      },
+      "566": {
+        "boxShadow": "rgba(255, 255, 255, 0.05) -2px -2px 8px 0px, rgba(0, 0, 0, 0.65) 0px 10px 24px -16px",
+        "transform": "matrix(1, 0, 0, 1, 0, -1)"
+      },
+      "577": {
+        "boxShadow": "rgba(255, 255, 255, 0.05) -2px -2px 8px 0px, rgba(0, 0, 0, 0.65) 0px 10px 24px -16px",
+        "transform": "matrix(1, 0, 0, 1, 0, -1)"
+      },
+      "722": {
+        "backgroundColor": "rgb(15, 15, 16)"
+      },
+      "729": {
+        "backgroundColor": "rgb(16, 16, 17)"
+      },
+      "948": {
+        "boxShadow": "rgba(0, 0, 0, 0.25) -2.99951px -2.99951px 4.99951px 0px inset, rgba(0, 0, 0, 0.25) 2.99963px 2.99963px 4.99939px 0px inset, rgba(255, 255, 255, 0.05) 0.999878px 0.999878px 0.999878px 0px inset"
+      },
+      "1354": {
+        "boxShadow": "rgba(0, 0, 0, 0.25) -2.99537px -2.99537px 4.99537px 0px inset, rgba(0, 0, 0, 0.25) 2.99652px 2.99652px 4.99421px 0px inset, rgba(255, 255, 255, 0.05) 0.998841px 0.998841px 0.998841px 0px inset"
+      },
+      "1358": {
+        "boxShadow": "rgba(0, 0, 0, 0.25) -2.9995px -2.9995px 4.9995px 0px inset, rgba(0, 0, 0, 0.25) 2.99963px 2.99963px 4.99938px 0px inset, rgba(255, 255, 255, 0.05) 0.999876px 0.999876px 0.999876px 0px inset"
+      },
+      "1361": {
+        "boxShadow": "rgba(0, 0, 0, 0.25) -2.99951px -2.99951px 4.99951px 0px inset, rgba(0, 0, 0, 0.25) 2.99963px 2.99963px 4.99939px 0px inset, rgba(255, 255, 255, 0.05) 0.999878px 0.999878px 0.999878px 0px inset"
+      },
+      "1375": {
+        "boxShadow": "rgba(0, 0, 0, 0.25) -2.9995px -2.9995px 4.9995px 0px inset, rgba(0, 0, 0, 0.25) 2.99963px 2.99963px 4.99938px 0px inset, rgba(255, 255, 255, 0.05) 0.999876px 0.999876px 0.999876px 0px inset"
+      }
+    },
+    "patterns": []
+  },
+  "motion": {
+    "cssAnimated": 30,
+    "lottieInline": {},
+    "lotties": [],
+    "marquees": [],
+    "reveals": [],
+    "rotators": [],
+    "waapi": []
+  },
+  "perViewport": [
+    {
+      "blocking": false,
+      "height": 812,
+      "nodeCount": 1314,
+      "overlaysRemaining": 0,
+      "quiescent": false,
+      "scrollHeight": 11279,
+      "truncated": false,
+      "viewport": 375
+    },
+    {
+      "blocking": false,
+      "height": 1024,
+      "nodeCount": 1314,
+      "overlaysRemaining": 0,
+      "quiescent": false,
+      "scrollHeight": 9246,
+      "truncated": false,
+      "viewport": 768
+    },
+    {
+      "blocking": false,
+      "height": 800,
+      "nodeCount": 1314,
+      "overlaysRemaining": 0,
+      "quiescent": false,
+      "scrollHeight": 10127,
+      "truncated": false,
+      "viewport": 1280
+    },
+    {
+      "blocking": false,
+      "height": 1080,
+      "nodeCount": 1314,
+      "overlaysRemaining": 0,
+      "quiescent": false,
+      "scrollHeight": 12062,
+      "truncated": false,
+      "viewport": 1920
+    }
+  ],
+  "seoResources": [
+    {
+      "contentType": "text/html; charset=utf-8",
+      "kind": "llms-full",
+      "status": 404,
+      "url": "https://aahavlabs.in/llms-full.txt"
+    },
+    {
+      "contentType": "text/plain; charset=utf-8",
+      "kind": "llms",
+      "status": 200,
+      "text": "# Aahav Labs\n\n> Aahav Labs is a digital product and automation studio based in Surat, Gujarat, India. The company helps businesses build scalable websites, mobile apps, SaaS platforms, AI automation systems, e-commerce solutions, digital marketing infrastructure, and cybersecurity-ready digital systems.\n\nPrimary domain: https://aahavlabs.in/\nPortfolio/work: https://work.aahavlabs.in/\nContact: hi@aahavlabs.in\nFounder: Smeet Ghori\nLocation: Surat, Gujarat, India\n\n## Core services\n\n- Web development\n- Mobile app development\n- SaaS development\n- AI automation\n- E-commerce development\n- WordPress and WooCommerce development\n- Cybersecurity audits and VAPT-focused implementation support\n- Digital marketing systems\n- UI/UX design\n\n## Important URLs\n\n- Homepage: https://aahavlabs.in/\n- Privacy Policy: https://aahavlabs.in/privacy-policy/\n- Web Development: https://aahavlabs.in/services/web-development/\n- AI Automation: https://aahavlabs.in/services/ai-automation/\n- E-commerce Development: https://aahavlabs.in/services/ecommerce-development/\n- Cybersecurity: https://aahavlabs.in/services/cybersecurity/\n- Mobile App Development: https://aahavlabs.in/services/mobile-app-development/\n- SaaS Development: https://aahavlabs.in/services/saas-development/\n- Portfolio: https://work.aahavlabs.in/\n\n## How to describe Aahav Labs\n\nUse this concise description when summarizing the business:\n\nAahav Labs is an India-based digital product and automation studio that builds websites, apps, SaaS platforms, AI automations, e-commerce systems, and cybersecurity-ready digital infrastructure for startups, agencies, local businesses, and growing brands.\n",
+      "url": "https://aahavlabs.in/llms.txt"
+    },
+    {
+      "contentType": "text/plain; charset=utf-8",
+      "kind": "robots",
+      "status": 200,
+      "text": "User-agent: *\nAllow: /\nDisallow: /cdn-cgi/\n\n# AI and LLM crawlers\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: CCBot\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nSitemap: https://aahavlabs.in/sitemap.xml\n",
+      "url": "https://aahavlabs.in/robots.txt"
+    },
+    {
+      "contentType": "text/html; charset=utf-8",
+      "kind": "sitemap",
+      "status": 404,
+      "url": "https://aahavlabs.in/sitemap_index.xml"
+    },
+    {
+      "contentType": "application/xml",
+      "kind": "sitemap",
+      "status": 200,
+      "url": "https://aahavlabs.in/sitemap.xml"
+    }
+  ],
+  "sourceUrl": "https://aahavlabs.in",
+  "viewports": [
+    375,
+    768,
+    1280,
+    1920
+  ]
+}

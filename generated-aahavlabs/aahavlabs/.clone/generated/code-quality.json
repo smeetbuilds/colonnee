@@ -1,0 +1,744 @@
+{
+  "appDir": "app",
+  "hotspots": [
+    {
+      "file": "src/app/sections/faq-section.tsx",
+      "metrics": {
+        "arbitraryBands": 0,
+        "arbitraryPxRem": 795,
+        "breakpointUtilities": 1183,
+        "dataCid": 298,
+        "dataDittoId": 0,
+        "decimalArbitraryPx": 568,
+        "files": 1,
+        "jsxTags": 298,
+        "mapCalls": 0,
+        "styleRefs": 0,
+        "switchCases": 0,
+        "variantSlotComponents": 0
+      }
+    },
+    {
+      "file": "src/app/sections/gallery-showcase-section.tsx",
+      "metrics": {
+        "arbitraryBands": 0,
+        "arbitraryPxRem": 827,
+        "breakpointUtilities": 1048,
+        "dataCid": 163,
+        "dataDittoId": 0,
+        "decimalArbitraryPx": 500,
+        "files": 1,
+        "jsxTags": 167,
+        "mapCalls": 2,
+        "styleRefs": 1,
+        "switchCases": 0,
+        "variantSlotComponents": 0
+      }
+    },
+    {
+      "file": "src/app/sections/vision-to-reality-section.tsx",
+      "metrics": {
+        "arbitraryBands": 0,
+        "arbitraryPxRem": 287,
+        "breakpointUtilities": 436,
+        "dataCid": 63,
+        "dataDittoId": 0,
+        "decimalArbitraryPx": 186,
+        "files": 1,
+        "jsxTags": 64,
+        "mapCalls": 0,
+        "styleRefs": 0,
+        "switchCases": 0,
+        "variantSlotComponents": 0
+      }
+    },
+    {
+      "file": "src/app/sections/commitment-to-quality-section.tsx",
+      "metrics": {
+        "arbitraryBands": 0,
+        "arbitraryPxRem": 248,
+        "breakpointUtilities": 349,
+        "dataCid": 55,
+        "dataDittoId": 0,
+        "decimalArbitraryPx": 151,
+        "files": 1,
+        "jsxTags": 56,
+        "mapCalls": 0,
+        "styleRefs": 0,
+        "switchCases": 0,
+        "variantSlotComponents": 0
+      }
+    },
+    {
+      "file": "src/app/sections/cta-section.tsx",
+      "metrics": {
+        "arbitraryBands": 0,
+        "arbitraryPxRem": 186,
+        "breakpointUtilities": 259,
+        "dataCid": 33,
+        "dataDittoId": 0,
+        "decimalArbitraryPx": 116,
+        "files": 1,
+        "jsxTags": 36,
+        "mapCalls": 2,
+        "styleRefs": 1,
+        "switchCases": 0,
+        "variantSlotComponents": 0
+      }
+    },
+    {
+      "file": "src/app/sections/development-process-section.tsx",
+      "metrics": {
+        "arbitraryBands": 0,
+        "arbitraryPxRem": 177,
+        "breakpointUtilities": 242,
+        "dataCid": 68,
+        "dataDittoId": 0,
+        "decimalArbitraryPx": 85,
+        "files": 1,
+        "jsxTags": 68,
+        "mapCalls": 0,
+        "styleRefs": 0,
+        "switchCases": 0,
+        "variantSlotComponents": 0
+      }
+    },
+    {
+      "file": "src/app/sections/header.tsx",
+      "metrics": {
+        "arbitraryBands": 0,
+        "arbitraryPxRem": 112,
+        "breakpointUtilities": 144,
+        "dataCid": 19,
+        "dataDittoId": 0,
+        "decimalArbitraryPx": 81,
+        "files": 1,
+        "jsxTags": 19,
+        "mapCalls": 0,
+        "styleRefs": 0,
+        "switchCases": 0,
+        "variantSlotComponents": 0
+      }
+    },
+    {
+      "file": "src/app/sections/feature-grid-section2.tsx",
+      "metrics": {
+        "arbitraryBands": 0,
+        "arbitraryPxRem": 74,
+        "breakpointUtilities": 127,
+        "dataCid": 24,
+        "dataDittoId": 0,
+        "decimalArbitraryPx": 41,
+        "files": 1,
+        "jsxTags": 25,
+        "mapCalls": 1,
+        "styleRefs": 1,
+        "switchCases": 0,
+        "variantSlotComponents": 0
+      }
+    },
+    {
+      "file": "src/app/sections/hero-section.tsx",
+      "metrics": {
+        "arbitraryBands": 0,
+        "arbitraryPxRem": 52,
+        "breakpointUtilities": 82,
+        "dataCid": 14,
+        "dataDittoId": 0,
+        "decimalArbitraryPx": 33,
+        "files": 1,
+        "jsxTags": 14,
+        "mapCalls": 0,
+        "styleRefs": 0,
+        "switchCases": 0,
+        "variantSlotComponents": 0
+      }
+    },
+    {
+      "file": "src/app/sections/frameworks-we-use-section.tsx",
+      "metrics": {
+        "arbitraryBands": 0,
+        "arbitraryPxRem": 54,
+        "breakpointUtilities": 91,
+        "dataCid": 26,
+        "dataDittoId": 0,
+        "decimalArbitraryPx": 30,
+        "files": 1,
+        "jsxTags": 26,
+        "mapCalls": 0,
+        "styleRefs": 0,
+        "switchCases": 0,
+        "variantSlotComponents": 0
+      }
+    },
+    {
+      "file": "src/app/components/feature-card.tsx",
+      "metrics": {
+        "arbitraryBands": 0,
+        "arbitraryPxRem": 46,
+        "breakpointUtilities": 65,
+        "dataCid": 7,
+        "dataDittoId": 0,
+        "decimalArbitraryPx": 31,
+        "files": 1,
+        "jsxTags": 7,
+        "mapCalls": 0,
+        "styleRefs": 0,
+        "switchCases": 0,
+        "variantSlotComponents": 0
+      }
+    },
+    {
+      "file": "src/app/_styles.ts",
+      "metrics": {
+        "arbitraryBands": 0,
+        "arbitraryPxRem": 37,
+        "breakpointUtilities": 54,
+        "dataCid": 0,
+        "dataDittoId": 0,
+        "decimalArbitraryPx": 28,
+        "files": 1,
+        "jsxTags": 0,
+        "mapCalls": 0,
+        "styleRefs": 10,
+        "switchCases": 0,
+        "variantSlotComponents": 0
+      }
+    },
+    {
+      "file": "src/app/sections/tech-stack-section.tsx",
+      "metrics": {
+        "arbitraryBands": 0,
+        "arbitraryPxRem": 41,
+        "breakpointUtilities": 63,
+        "dataCid": 18,
+        "dataDittoId": 0,
+        "decimalArbitraryPx": 25,
+        "files": 1,
+        "jsxTags": 18,
+        "mapCalls": 0,
+        "styleRefs": 0,
+        "switchCases": 0,
+        "variantSlotComponents": 0
+      }
+    },
+    {
+      "file": "src/app/sections/footer.tsx",
+      "metrics": {
+        "arbitraryBands": 0,
+        "arbitraryPxRem": 36,
+        "breakpointUtilities": 51,
+        "dataCid": 11,
+        "dataDittoId": 0,
+        "decimalArbitraryPx": 25,
+        "files": 1,
+        "jsxTags": 11,
+        "mapCalls": 0,
+        "styleRefs": 0,
+        "switchCases": 0,
+        "variantSlotComponents": 0
+      }
+    },
+    {
+      "file": "src/app/components/tile3.tsx",
+      "metrics": {
+        "arbitraryBands": 0,
+        "arbitraryPxRem": 31,
+        "breakpointUtilities": 45,
+        "dataCid": 3,
+        "dataDittoId": 0,
+        "decimalArbitraryPx": 20,
+        "files": 1,
+        "jsxTags": 3,
+        "mapCalls": 0,
+        "styleRefs": 6,
+        "switchCases": 0,
+        "variantSlotComponents": 0
+      }
+    },
+    {
+      "file": "src/app/components/tile2.tsx",
+      "metrics": {
+        "arbitraryBands": 0,
+        "arbitraryPxRem": 34,
+        "breakpointUtilities": 37,
+        "dataCid": 6,
+        "dataDittoId": 0,
+        "decimalArbitraryPx": 16,
+        "files": 1,
+        "jsxTags": 6,
+        "mapCalls": 0,
+        "styleRefs": 6,
+        "switchCases": 0,
+        "variantSlotComponents": 0
+      }
+    },
+    {
+      "file": "src/app/components/feature-card2.tsx",
+      "metrics": {
+        "arbitraryBands": 0,
+        "arbitraryPxRem": 32,
+        "breakpointUtilities": 49,
+        "dataCid": 7,
+        "dataDittoId": 0,
+        "decimalArbitraryPx": 14,
+        "files": 1,
+        "jsxTags": 7,
+        "mapCalls": 0,
+        "styleRefs": 6,
+        "switchCases": 0,
+        "variantSlotComponents": 0
+      }
+    },
+    {
+      "file": "src/app/components/media-tile.tsx",
+      "metrics": {
+        "arbitraryBands": 0,
+        "arbitraryPxRem": 24,
+        "breakpointUtilities": 36,
+        "dataCid": 6,
+        "dataDittoId": 0,
+        "decimalArbitraryPx": 16,
+        "files": 1,
+        "jsxTags": 6,
+        "mapCalls": 0,
+        "styleRefs": 5,
+        "switchCases": 0,
+        "variantSlotComponents": 0
+      }
+    },
+    {
+      "file": "src/app/sections/additional-services-to-section.tsx",
+      "metrics": {
+        "arbitraryBands": 0,
+        "arbitraryPxRem": 17,
+        "breakpointUtilities": 35,
+        "dataCid": 9,
+        "dataDittoId": 0,
+        "decimalArbitraryPx": 13,
+        "files": 1,
+        "jsxTags": 10,
+        "mapCalls": 1,
+        "styleRefs": 1,
+        "switchCases": 0,
+        "variantSlotComponents": 0
+      }
+    },
+    {
+      "file": "src/app/sections/contacts-section.tsx",
+      "metrics": {
+        "arbitraryBands": 0,
+        "arbitraryPxRem": 19,
+        "breakpointUtilities": 32,
+        "dataCid": 12,
+        "dataDittoId": 0,
+        "decimalArbitraryPx": 11,
+        "files": 1,
+        "jsxTags": 12,
+        "mapCalls": 0,
+        "styleRefs": 0,
+        "switchCases": 0,
+        "variantSlotComponents": 0
+      }
+    }
+  ],
+  "quality": {
+    "caps": [],
+    "categories": {
+      "decomposition": {
+        "max": 18,
+        "metrics": {
+          "bigSections": 1,
+          "components": 29,
+          "dominancePct": 32.7
+        },
+        "score": 16
+      },
+      "duplication": {
+        "max": 12,
+        "metrics": {
+          "helperDupPct": 0,
+          "helperDups": 0,
+          "nearDupPairs": 0,
+          "svgPathRepeats": 0
+        },
+        "score": 12
+      },
+      "hygiene": {
+        "max": 14,
+        "metrics": {
+          "opaqueTokenPct": 19.6,
+          "probeArtifacts": 0,
+          "subpixelArbitraries": 2022,
+          "wsLiterals": 693
+        },
+        "score": 6.7
+      },
+      "payload": {
+        "max": 26,
+        "metrics": {
+          "inlineBlobKB": 0.1,
+          "maxFileKB": 86.5,
+          "maxLineKB": 15.3
+        },
+        "score": 18.2
+      },
+      "runtime": {
+        "max": 12,
+        "metrics": {
+          "uncleanedListeners": 0,
+          "undeclaredImports": 0
+        },
+        "score": 12
+      },
+      "semantics": {
+        "max": 18,
+        "metrics": {
+          "altCoveragePct": 100,
+          "ariaHiddenFocusables": 0,
+          "divRatioPct": 65.3,
+          "h1": 1,
+          "semanticTags": 67
+        },
+        "score": 15.7
+      }
+    },
+    "dir": "app",
+    "grade": "B-",
+    "offenders": [
+      {
+        "file": "(styles)",
+        "metric": "frozen sub-pixel arbitraries",
+        "value": 2022
+      },
+      {
+        "file": "src/app/ditto.css",
+        "metric": "file bytes",
+        "value": 86530
+      },
+      {
+        "file": "(markup)",
+        "metric": "{\" \"} whitespace literals",
+        "value": 693
+      },
+      {
+        "file": "src/app/sections/faq-section.tsx",
+        "metric": "section LOC",
+        "value": 714
+      },
+      {
+        "file": "(css)",
+        "metric": "opaque --token defs",
+        "value": 32
+      },
+      {
+        "file": "src/app/layout.tsx",
+        "metric": "max line chars",
+        "value": 15253
+      },
+      {
+        "file": "src/app/content.ts",
+        "metric": "inline blob bytes",
+        "value": 112
+      }
+    ],
+    "raw": {
+      "componentModules": 30,
+      "files": 41,
+      "inlineBytes": 112,
+      "maxFileTags": 298,
+      "totalTags": 911,
+      "worstFileBytes": 86530,
+      "worstLineChars": 15253
+    },
+    "total": 80.6
+  },
+  "recipes": [
+    {
+      "confidence": 0.87,
+      "dataModel": "cards",
+      "files": [
+        "src/app/sections/vision-to-reality-section.tsx"
+      ],
+      "id": "recipe-001",
+      "itemCount": 2,
+      "itemParentCid": "n62",
+      "kind": "card-grid",
+      "metrics": {
+        "arbitraryBands": 0,
+        "arbitraryPxRem": 287,
+        "breakpointUtilities": 436,
+        "dataCid": 63,
+        "dataDittoId": 0,
+        "decimalArbitraryPx": 186,
+        "files": 1,
+        "jsxTags": 64,
+        "mapCalls": 0,
+        "styleRefs": 0,
+        "switchCases": 0,
+        "variantSlotComponents": 0
+      },
+      "notes": [
+        "no arbitrary breakpoint bands in matched files",
+        "contains frozen non-integer arbitrary measurements",
+        "responsive logic uses named breakpoints"
+      ],
+      "rootCid": "n54"
+    },
+    {
+      "confidence": 0.87,
+      "dataModel": "cards",
+      "files": [
+        "src/app/ditto.css",
+        "src/app/sections/commitment-to-quality-section.tsx"
+      ],
+      "id": "recipe-002",
+      "itemCount": 2,
+      "itemParentCid": "n126",
+      "kind": "card-grid",
+      "metrics": {
+        "arbitraryBands": 0,
+        "arbitraryPxRem": 248,
+        "breakpointUtilities": 349,
+        "dataCid": 511,
+        "dataDittoId": 0,
+        "decimalArbitraryPx": 151,
+        "files": 2,
+        "jsxTags": 56,
+        "mapCalls": 0,
+        "styleRefs": 0,
+        "switchCases": 0,
+        "variantSlotComponents": 0
+      },
+      "notes": [
+        "no arbitrary breakpoint bands in matched files",
+        "contains frozen non-integer arbitrary measurements",
+        "responsive logic uses named breakpoints"
+      ],
+      "rootCid": "n118"
+    },
+    {
+      "confidence": 1,
+      "dataModel": "features",
+      "files": [
+        "src/app/_cids.ts",
+        "src/app/ditto.css",
+        "src/app/page.tsx",
+        "src/app/sections/feature-grid-section.tsx",
+        "src/app/sections/feature-grid-section2.tsx"
+      ],
+      "id": "recipe-003",
+      "itemCount": 6,
+      "itemParentCid": "n181",
+      "kind": "feature-grid",
+      "metrics": {
+        "arbitraryBands": 0,
+        "arbitraryPxRem": 97,
+        "breakpointUtilities": 169,
+        "dataCid": 498,
+        "dataDittoId": 0,
+        "decimalArbitraryPx": 58,
+        "files": 5,
+        "jsxTags": 60,
+        "mapCalls": 2,
+        "styleRefs": 1,
+        "switchCases": 0,
+        "variantSlotComponents": 0
+      },
+      "notes": [
+        "uses per-instance style override plumbing",
+        "no arbitrary breakpoint bands in matched files",
+        "contains frozen non-integer arbitrary measurements",
+        "responsive logic uses named breakpoints"
+      ],
+      "rootCid": "n174"
+    },
+    {
+      "confidence": 0.9,
+      "dataModel": null,
+      "files": [
+        "src/app/ditto.css",
+        "src/app/page.tsx",
+        "src/app/sections/gallery-showcase-section.tsx"
+      ],
+      "id": "recipe-004",
+      "itemCount": 6,
+      "itemParentCid": "n232",
+      "kind": "gallery-showcase",
+      "metrics": {
+        "arbitraryBands": 0,
+        "arbitraryPxRem": 834,
+        "breakpointUtilities": 1060,
+        "dataCid": 629,
+        "dataDittoId": 0,
+        "decimalArbitraryPx": 505,
+        "files": 3,
+        "jsxTags": 193,
+        "mapCalls": 2,
+        "styleRefs": 1,
+        "switchCases": 0,
+        "variantSlotComponents": 0
+      },
+      "notes": [
+        "uses per-instance style override plumbing",
+        "no arbitrary breakpoint bands in matched files",
+        "contains frozen non-integer arbitrary measurements",
+        "responsive logic uses named breakpoints"
+      ],
+      "rootCid": "n224"
+    },
+    {
+      "confidence": 0.97,
+      "dataModel": "logos",
+      "files": [
+        "src/app/_cids.ts",
+        "src/app/sections/gallery-showcase-section.tsx"
+      ],
+      "id": "recipe-005",
+      "itemCount": 6,
+      "itemParentCid": "n399",
+      "kind": "logo-cloud",
+      "metrics": {
+        "arbitraryBands": 0,
+        "arbitraryPxRem": 827,
+        "breakpointUtilities": 1048,
+        "dataCid": 163,
+        "dataDittoId": 0,
+        "decimalArbitraryPx": 500,
+        "files": 2,
+        "jsxTags": 167,
+        "mapCalls": 2,
+        "styleRefs": 1,
+        "switchCases": 0,
+        "variantSlotComponents": 0
+      },
+      "notes": [
+        "uses per-instance style override plumbing",
+        "no arbitrary breakpoint bands in matched files",
+        "contains frozen non-integer arbitrary measurements",
+        "responsive logic uses named breakpoints"
+      ],
+      "rootCid": "n224"
+    },
+    {
+      "confidence": 0.82,
+      "dataModel": "cards",
+      "files": [
+        "src/app/ditto.css",
+        "src/app/sections/frameworks-we-use-section.tsx"
+      ],
+      "id": "recipe-006",
+      "itemCount": 2,
+      "itemParentCid": "n531",
+      "kind": "card-grid",
+      "metrics": {
+        "arbitraryBands": 0,
+        "arbitraryPxRem": 54,
+        "breakpointUtilities": 91,
+        "dataCid": 482,
+        "dataDittoId": 0,
+        "decimalArbitraryPx": 30,
+        "files": 2,
+        "jsxTags": 26,
+        "mapCalls": 0,
+        "styleRefs": 0,
+        "switchCases": 0,
+        "variantSlotComponents": 0
+      },
+      "notes": [
+        "no arbitrary breakpoint bands in matched files",
+        "contains frozen non-integer arbitrary measurements",
+        "responsive logic uses named breakpoints",
+        "low-confidence recipe; report-only for now"
+      ],
+      "rootCid": "n524"
+    },
+    {
+      "confidence": 0.95,
+      "dataModel": "features",
+      "files": [
+        "src/app/_cids.ts",
+        "src/app/ditto.css",
+        "src/app/page.tsx",
+        "src/app/sections/feature-grid-section.tsx",
+        "src/app/sections/feature-grid-section2.tsx"
+      ],
+      "id": "recipe-007",
+      "itemCount": 4,
+      "itemParentCid": "n565",
+      "kind": "feature-grid",
+      "metrics": {
+        "arbitraryBands": 0,
+        "arbitraryPxRem": 97,
+        "breakpointUtilities": 169,
+        "dataCid": 498,
+        "dataDittoId": 0,
+        "decimalArbitraryPx": 58,
+        "files": 5,
+        "jsxTags": 60,
+        "mapCalls": 2,
+        "styleRefs": 1,
+        "switchCases": 0,
+        "variantSlotComponents": 0
+      },
+      "notes": [
+        "uses per-instance style override plumbing",
+        "no arbitrary breakpoint bands in matched files",
+        "contains frozen non-integer arbitrary measurements",
+        "responsive logic uses named breakpoints"
+      ],
+      "rootCid": "n550"
+    },
+    {
+      "confidence": 0.7,
+      "dataModel": null,
+      "files": [
+        "src/app/sections/cta-section.tsx"
+      ],
+      "id": "recipe-008",
+      "itemCount": null,
+      "itemParentCid": null,
+      "kind": "cta-band",
+      "metrics": {
+        "arbitraryBands": 0,
+        "arbitraryPxRem": 186,
+        "breakpointUtilities": 259,
+        "dataCid": 33,
+        "dataDittoId": 0,
+        "decimalArbitraryPx": 116,
+        "files": 1,
+        "jsxTags": 36,
+        "mapCalls": 2,
+        "styleRefs": 1,
+        "switchCases": 0,
+        "variantSlotComponents": 0
+      },
+      "notes": [
+        "uses per-instance style override plumbing",
+        "no arbitrary breakpoint bands in matched files",
+        "contains frozen non-integer arbitrary measurements",
+        "responsive logic uses named breakpoints",
+        "low-confidence recipe; report-only for now"
+      ],
+      "rootCid": "n980"
+    }
+  ],
+  "summary": {
+    "arbitraryBands": 0,
+    "arbitraryPxRem": 3190,
+    "breakpointUtilities": 4535,
+    "componentModules": 30,
+    "dataCid": 1330,
+    "dataDittoId": 0,
+    "decimalArbitraryPx": 2022,
+    "files": 41,
+    "jsxTags": 918,
+    "mapCalls": 8,
+    "qualityTotal": 80.6,
+    "styleRefs": 43,
+    "switchCases": 0,
+    "totalTags": 911,
+    "variantSlotComponents": 0
+  },
+  "version": 1
+}

@@ -1,0 +1,1167 @@
+[
+  {
+    "bytes": 466,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/89363b79cd40.png",
+    "reason": null,
+    "sourceUrl": "https://assets.vercel.com/image/upload/front/favicon/vercel/180x180.png",
+    "storedFile": "89363b79cd40.png",
+    "type": "image",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 4574,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/62d9d5fed5c4.png",
+    "reason": null,
+    "sourceUrl": "https://avatars.githubusercontent.com/u/54469796?s=200&v=4",
+    "storedFile": "62d9d5fed5c4.png",
+    "type": "image",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 123348,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/fonts/30771aad899d.ttf",
+    "reason": null,
+    "sourceUrl": "https://cdn.prod.website-files.com/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50aa4_Onest-VariableFont_wght.ttf",
+    "storedFile": "30771aad899d.ttf",
+    "type": "font",
+    "via": [
+      "css-url",
+      "network"
+    ]
+  },
+  {
+    "bytes": 893,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/a0f0d5bcfd1b.avif",
+    "reason": null,
+    "sourceUrl": "https://cdn.prod.website-files.com/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50aed_icon-bullit.avif",
+    "storedFile": "a0f0d5bcfd1b.avif",
+    "type": "image",
+    "via": [
+      "css-url",
+      "network"
+    ]
+  },
+  {
+    "bytes": 28786,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/1819633abaac.avif",
+    "reason": null,
+    "sourceUrl": "https://cdn.prod.website-files.com/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b65_pricing_image-site-right.avif",
+    "storedFile": "1819633abaac.avif",
+    "type": "image",
+    "via": [
+      "css-url"
+    ]
+  },
+  {
+    "bytes": 27985,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/d72e1a02bacd.avif",
+    "reason": null,
+    "sourceUrl": "https://cdn.prod.website-files.com/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50bcc_pricing_image-site-left.avif",
+    "storedFile": "d72e1a02bacd.avif",
+    "type": "image",
+    "via": [
+      "css-url"
+    ]
+  },
+  {
+    "bytes": 15086,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/12a2d8619f50.ico",
+    "reason": null,
+    "sourceUrl": "https://claude.ai/favicon.ico",
+    "storedFile": "12a2d8619f50.ico",
+    "type": "image",
+    "via": [
+      "img[src]"
+    ]
+  },
+  {
+    "bytes": 23073,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/efb0506b4ae9.png",
+    "reason": null,
+    "sourceUrl": "https://clone-canvas.local/0-lfxbf0.png",
+    "storedFile": "efb0506b4ae9.png",
+    "type": "image",
+    "via": [
+      "canvas-still"
+    ]
+  },
+  {
+    "bytes": 9662,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/a9726023f355.ico",
+    "reason": null,
+    "sourceUrl": "https://codeium.com/favicon.ico",
+    "storedFile": "a9726023f355.ico",
+    "type": "image",
+    "via": [
+      "img[src]"
+    ]
+  },
+  {
+    "bytes": 11068,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/svg/46ae28cb1f96.svg",
+    "reason": null,
+    "sourceUrl": "https://d3e54v103j8qbb.cloudfront.net/img/background-image.svg",
+    "storedFile": "46ae28cb1f96.svg",
+    "type": "svg",
+    "via": [
+      "css-url"
+    ]
+  },
+  {
+    "bytes": 167,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/svg/b97cd6429c0d.svg",
+    "reason": null,
+    "sourceUrl": "https://d3e54v103j8qbb.cloudfront.net/static/custom-checkbox-checkmark.589d534424.svg",
+    "storedFile": "b97cd6429c0d.svg",
+    "type": "svg",
+    "via": [
+      "css-url"
+    ]
+  },
+  {
+    "bytes": 0,
+    "classification": "skipped",
+    "impact": "visual_missing",
+    "localPath": null,
+    "reason": "http_404",
+    "sourceUrl": "https://elementor.com/favicon.ico",
+    "storedFile": null,
+    "type": "image",
+    "via": [
+      "img[src]"
+    ]
+  },
+  {
+    "bytes": 0,
+    "classification": "skipped",
+    "impact": "visual_missing",
+    "localPath": null,
+    "reason": "http_522",
+    "sourceUrl": "https://elementor.com/marketing/wp-content/uploads/2024/10/cropped-Element-E-Icon-Pink-on-White-1-192x192.png",
+    "storedFile": null,
+    "type": "image",
+    "via": [
+      "img[src]"
+    ]
+  },
+  {
+    "bytes": 6518,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/3f4e0f34d05d.ico",
+    "reason": null,
+    "sourceUrl": "https://github.com/favicon.ico",
+    "storedFile": "3f4e0f34d05d.ico",
+    "type": "image",
+    "via": [
+      "img[src]"
+    ]
+  },
+  {
+    "bytes": 7645,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/9cd0a4d1863e.ico",
+    "reason": null,
+    "sourceUrl": "https://lovable.dev/favicon.ico",
+    "storedFile": "9cd0a4d1863e.ico",
+    "type": "image",
+    "via": [
+      "img[src]"
+    ]
+  },
+  {
+    "bytes": 43,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/ba4ffd994838.gif",
+    "reason": null,
+    "sourceUrl": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A1008614590%3Ax%3A-3830%3Ay%3A-10170537%3At%3A3813%3Ap%3AAAAA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540161&t=gdpr(14)ti(1)",
+    "storedFile": "ba4ffd994838.gif",
+    "type": "image",
+    "via": [
+      "network"
+    ]
+  },
+  {
+    "bytes": 43,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/a1b7eddaf638.gif",
+    "reason": null,
+    "sourceUrl": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A1030674005%3Ax%3A-3830%3Ay%3A-10255082%3At%3A3822%3Ap%3AAA1AA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540162&t=gdpr(14)ti(1)",
+    "storedFile": "a1b7eddaf638.gif",
+    "type": "image",
+    "via": [
+      "network"
+    ]
+  },
+  {
+    "bytes": 43,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/ed7053b67eda.gif",
+    "reason": null,
+    "sourceUrl": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A1036888050%3Ax%3A-3830%3Ay%3A-11026558%3At%3A3909%3Ap%3AAA10AA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540171&t=gdpr(14)ti(1)",
+    "storedFile": "ed7053b67eda.gif",
+    "type": "image",
+    "via": [
+      "network"
+    ]
+  },
+  {
+    "bytes": 43,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/40904933364a.gif",
+    "reason": null,
+    "sourceUrl": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A1070474579%3Ax%3A-3830%3Ay%3A-10942013%3At%3A3899%3Ap%3AAA9AA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540170&t=gdpr(14)ti(1)",
+    "storedFile": "40904933364a.gif",
+    "type": "image",
+    "via": [
+      "network"
+    ]
+  },
+  {
+    "bytes": 43,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/cbfb7d52abe7.gif",
+    "reason": null,
+    "sourceUrl": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A122182337%3Ax%3A-3830%3Ay%3A-10340949%3At%3A3832%3Ap%3AAA2AA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540163&t=gdpr(14)ti(1)",
+    "storedFile": "cbfb7d52abe7.gif",
+    "type": "image",
+    "via": [
+      "network"
+    ]
+  },
+  {
+    "bytes": 43,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/1cd84aedab22.gif",
+    "reason": null,
+    "sourceUrl": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A180461691%3Ax%3A-3830%3Ay%3A-10512681%3At%3A3851%3Ap%3AAA4AA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540165&t=gdpr(14)ti(1)",
+    "storedFile": "1cd84aedab22.gif",
+    "type": "image",
+    "via": [
+      "network"
+    ]
+  },
+  {
+    "bytes": 43,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/f2bf2bc284b2.gif",
+    "reason": null,
+    "sourceUrl": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A443516620%3Ax%3A-3830%3Ay%3A-10598548%3At%3A3861%3Ap%3AAA5AA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540166&t=gdpr(14)ti(1)",
+    "storedFile": "f2bf2bc284b2.gif",
+    "type": "image",
+    "via": [
+      "network"
+    ]
+  },
+  {
+    "bytes": 43,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/a509caff71a6.gif",
+    "reason": null,
+    "sourceUrl": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A488419550%3Ax%3A-3830%3Ay%3A-10684414%3At%3A3870%3Ap%3AAA6AA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540167&t=gdpr(14)ti(1)",
+    "storedFile": "a509caff71a6.gif",
+    "type": "image",
+    "via": [
+      "network"
+    ]
+  },
+  {
+    "bytes": 43,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/7f6aa88aa960.gif",
+    "reason": null,
+    "sourceUrl": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A636304070%3Ax%3A-3830%3Ay%3A-11112425%3At%3A3918%3Ap%3AAA11AA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540172&t=gdpr(14)ti(1)",
+    "storedFile": "7f6aa88aa960.gif",
+    "type": "image",
+    "via": [
+      "network"
+    ]
+  },
+  {
+    "bytes": 43,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/82f5ee87d9b8.gif",
+    "reason": null,
+    "sourceUrl": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A725073829%3Ax%3A-3830%3Ay%3A-10856147%3At%3A3889%3Ap%3AAA8AA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540169&t=gdpr(14)ti(1)",
+    "storedFile": "82f5ee87d9b8.gif",
+    "type": "image",
+    "via": [
+      "network"
+    ]
+  },
+  {
+    "bytes": 43,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/c70bd6641e6e.gif",
+    "reason": null,
+    "sourceUrl": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A752677088%3Ax%3A-3830%3Ay%3A-11370024%3At%3A3947%3Ap%3AAA14AA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540174&t=gdpr(14)ti(1)",
+    "storedFile": "c70bd6641e6e.gif",
+    "type": "image",
+    "via": [
+      "network"
+    ]
+  },
+  {
+    "bytes": 43,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/319e9e714f21.gif",
+    "reason": null,
+    "sourceUrl": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A835605407%3Ax%3A-3830%3Ay%3A-11284157%3At%3A3937%3Ap%3AAA13AA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540173&t=gdpr(14)ti(1)",
+    "storedFile": "319e9e714f21.gif",
+    "type": "image",
+    "via": [
+      "network"
+    ]
+  },
+  {
+    "bytes": 43,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/a7c68281b5a6.gif",
+    "reason": null,
+    "sourceUrl": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A863857099%3Ax%3A-3830%3Ay%3A-10426815%3At%3A3841%3Ap%3AAA3AA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540164&t=gdpr(14)ti(1)",
+    "storedFile": "a7c68281b5a6.gif",
+    "type": "image",
+    "via": [
+      "network"
+    ]
+  },
+  {
+    "bytes": 43,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/e090a47d4be9.gif",
+    "reason": null,
+    "sourceUrl": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A874870028%3Ax%3A-3830%3Ay%3A-11198291%3At%3A3928%3Ap%3AAA12AA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540172&t=gdpr(14)ti(1)",
+    "storedFile": "e090a47d4be9.gif",
+    "type": "image",
+    "via": [
+      "network"
+    ]
+  },
+  {
+    "bytes": 43,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/53c1f70883e9.gif",
+    "reason": null,
+    "sourceUrl": "https://mc.yandex.com/clmap/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&pointer-click=rn%3A905465390%3Ax%3A-3830%3Ay%3A-10770280%3At%3A3880%3Ap%3AAA7AA2AA%C2%8411%C2%89%3AX%3A0%3AY%3A0&hidv2=3846329234051039454&browser-info=u%3A1783539780142096438%3Av%3A2580%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Arqnl%3A1%3Ast%3A1783540168&t=gdpr(14)ti(1)",
+    "storedFile": "53c1f70883e9.gif",
+    "type": "image",
+    "via": [
+      "network"
+    ]
+  },
+  {
+    "bytes": 43,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/1d72752994cd.gif",
+    "reason": null,
+    "sourceUrl": "https://mc.yandex.com/metrika/advert.gif?t=gdpr(14)ti(4)",
+    "storedFile": "1d72752994cd.gif",
+    "type": "image",
+    "via": [
+      "network"
+    ]
+  },
+  {
+    "bytes": 43,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/4f8d706c3ffe.gif",
+    "reason": null,
+    "sourceUrl": "https://mc.yandex.com/sync_cookie_image_decide?cid=103306968&scid=4b2c67ed-bdfb-2dd4-ef02-99d5364f030d&token=11086.idY1NASfaReL4xdya1dgOx4hobxhIZiyWr9gZmj2W9PcUD3OcM4UPdTTbzwEKN6sCMW4pj79TyY4NhmrxAhorwKUFoMkDDtDJj5MxdH9b7U%2C.SNu7MWK1BkItqs3bjZs3CfxjMo8%2C",
+    "storedFile": "4f8d706c3ffe.gif",
+    "type": "image",
+    "via": [
+      "network"
+    ]
+  },
+  {
+    "bytes": 43,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/1275fc903ec1.gif",
+    "reason": null,
+    "sourceUrl": "https://mc.yandex.com/watch/103306968?page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&charset=utf-8&hidv2=3846329234051039454&hittoken=1783539781_4254d5dba922aec7fbc9b614169dc013d1bdb2ad7dfe083ca06f4c2b99428a6c&browser-info=nb%3A1%3Acl%3A4324%3Aar%3A1%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Afu%3A0%3Aen%3Autf-8%3Ala%3Aen-US%40posix%3Av%3A2580%3Acn%3A1%3Adp%3A1%3Als%3A398704342932%3Ahid%3A843405150%3Az%3A0%3Ai%3A20260101000034%3Aet%3A1783539810%3Ac%3A1%3Arn%3A736820283%3Arqn%3A2%3Au%3A1783539780142096438%3Aw%3A1280x800%3As%3A1280x800x24%3Ask%3A1%3Awv%3A2%3Aco%3A0%3Antf%3A1%3Aeu%3A2%3Ans%3A1783539775190%3Aadb%3A2%3Arqnl%3A1%3Ast%3A1783539810&t=gdpr(14)clc(0-0-0)rqnt(2)aw(1)rcm(1)csu(0)cdl(na)eco(42018308)prs(2)wss(2)w2s(16)evt(4324)ti(0)&force-urlencoded=1",
+    "storedFile": "1275fc903ec1.gif",
+    "type": "image",
+    "via": [
+      "network"
+    ]
+  },
+  {
+    "bytes": 43,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/a74f743e2580.gif",
+    "reason": null,
+    "sourceUrl": "https://mc.yandex.com/webvisor/103306968?wv-part=1&wv-check=7425&wv-type=0&wmode=0&wv-hit=843405150&page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&rn=89247775&hidv2=3846329234051039454&browser-info=we%3A1%3Aet%3A1783540172%3Aw%3A1280x800%3Av%3A2580%3Az%3A0%3Ai%3A20260101000636%3Au%3A1783539780142096438%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Ast%3A1783540172&t=gdpr(14)ti(1)",
+    "storedFile": "a74f743e2580.gif",
+    "type": "image",
+    "via": [
+      "network"
+    ]
+  },
+  {
+    "bytes": 43,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/99255126c267.gif",
+    "reason": null,
+    "sourceUrl": "https://mc.yandex.com/webvisor/103306968?wv-part=2&wv-check=60431&wv-type=0&wmode=0&wv-hit=843405150&page-url=https%3A%2F%2Fwww.aahavlabs.in%2F&rn=912512757&hidv2=3846329234051039454&browser-info=we%3A1%3Aet%3A1783540203%3Aw%3A1920x1080%3Av%3A2580%3Az%3A0%3Ai%3A20260101000707%3Au%3A1783539780142096438%3Avf%3Acxcvitzjebe1sfh1wqh5e2qpo9rrv%3Ast%3A1783540203&t=gdpr(14)ti(1)",
+    "storedFile": "99255126c267.gif",
+    "type": "image",
+    "via": [
+      "network"
+    ]
+  },
+  {
+    "bytes": 43,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/12a994a9a5a5.gif",
+    "reason": null,
+    "sourceUrl": "https://mc.yandex.ru/sync_cookie_image_finish_secondary?cid=103306968&redirect_domain=mc.yandex.com&scid=8694b3ad-d75a-dd37-3d4b-0063df5a5fe1&token=11086.rvAD2Etr7Bsqi3Zfu4vZH1KBLUL66ufWRu9WwWOd-0oJyuN9KRhEbP-8Ti0EIRvX14mbebYALOYx1H2glKHQx5wEMeKry-fkt5TlPnmvsP0CZUrIhOIhe6peb0lF6pkRrxUpVvuRgOag5JLqfTfOlh4K6IJz3VRZV2yxp_0xv-cJHtajih5TYIGfZMGmPd0JiDOAILkp3R85RIjGFoRHrg%2C%2C.8Fzh3zy8SxRmlj3J_BoLhGViGno%2C",
+    "storedFile": "12a994a9a5a5.gif",
+    "type": "image",
+    "via": [
+      "network"
+    ]
+  },
+  {
+    "bytes": 0,
+    "classification": "skipped",
+    "impact": "visual_missing",
+    "localPath": null,
+    "reason": "http_404",
+    "sourceUrl": "https://neon.tech/favicon.ico",
+    "storedFile": null,
+    "type": "image",
+    "via": [
+      "img[src]"
+    ]
+  },
+  {
+    "bytes": 0,
+    "classification": "skipped",
+    "impact": "visual_missing",
+    "localPath": null,
+    "reason": "http_404",
+    "sourceUrl": "https://replit.com/public/icons/apple-touch-icon.png",
+    "storedFile": null,
+    "type": "image",
+    "via": [
+      "img[src]"
+    ]
+  },
+  {
+    "bytes": 239590,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/14cdde5f5577.png",
+    "reason": null,
+    "sourceUrl": "https://res.cloudinary.com/dz5shdupy/image/upload/c_crop,w_1000,h_1000/v1761512002/Aahav_Labs_logo.png",
+    "storedFile": "14cdde5f5577.png",
+    "type": "image",
+    "via": [
+      "head link[rel=\"apple-touch-icon\"]",
+      "head link[rel=\"icon\"]",
+      "head link[rel=\"shortcut icon\"]",
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 259509,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/35e7ce65b5ca.png",
+    "reason": null,
+    "sourceUrl": "https://res.cloudinary.com/dz5shdupy/image/upload/v1761512002/Aahav_Labs_logo.png",
+    "storedFile": "35e7ce65b5ca.png",
+    "type": "image",
+    "via": [
+      "img[src]"
+    ]
+  },
+  {
+    "bytes": 243434,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/4fdd7c0540a8.png",
+    "reason": null,
+    "sourceUrl": "https://res.cloudinary.com/dz5shdupy/image/upload/v1761512180/aahav_labs_logo_full.png",
+    "storedFile": "4fdd7c0540a8.png",
+    "type": "image",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 73208,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/4045d16680da.png",
+    "reason": null,
+    "sourceUrl": "https://res.cloudinary.com/dz5shdupy/image/upload/v1761594346/Contact_Us_aahav_labs.png",
+    "storedFile": "4045d16680da.png",
+    "type": "image",
+    "via": [
+      "img[src]",
+      "img[srcset]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 24007,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/c50859739c9a.png",
+    "reason": null,
+    "sourceUrl": "https://res.cloudinary.com/dz5shdupy/image/upload/v1761597549/aahav_labs_smeet_ghori.png",
+    "storedFile": "c50859739c9a.png",
+    "type": "image",
+    "via": [
+      "css-url",
+      "network"
+    ]
+  },
+  {
+    "bytes": 1124583,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/2f0e98dfa3e1.png",
+    "reason": null,
+    "sourceUrl": "https://res.cloudinary.com/dz5shdupy/image/upload/v1761672697/alien-aahav-labs-smeet-ghori.png",
+    "storedFile": "2f0e98dfa3e1.png",
+    "type": "image",
+    "via": [
+      "img[srcset]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 59864,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/736b78c19f3d.png",
+    "reason": null,
+    "sourceUrl": "https://res.cloudinary.com/dz5shdupy/image/upload/v1761678544/aahav-labs-aahavlabs.png",
+    "storedFile": "736b78c19f3d.png",
+    "type": "image",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 74399,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/77f19505c839.png",
+    "reason": null,
+    "sourceUrl": "https://res.cloudinary.com/dz5shdupy/image/upload/v1761678620/74777e7e-743f-4270-a7a0-69e8db53f0cb.png",
+    "storedFile": "77f19505c839.png",
+    "type": "image",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 72351,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/019024dde9ce.png",
+    "reason": null,
+    "sourceUrl": "https://res.cloudinary.com/dz5shdupy/image/upload/v1761678624/deb0646b-8cce-4c75-a62b-10947de03e8f.png",
+    "storedFile": "019024dde9ce.png",
+    "type": "image",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 55082,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/85490146c6c3.png",
+    "reason": null,
+    "sourceUrl": "https://res.cloudinary.com/dz5shdupy/image/upload/v1761678665/6bbb3d30-b318-4e52-83e4-0bc69278ed56.png",
+    "storedFile": "85490146c6c3.png",
+    "type": "image",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 79545,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/e641632fd270.png",
+    "reason": null,
+    "sourceUrl": "https://res.cloudinary.com/dz5shdupy/image/upload/v1761678677/e4118f2b-27ae-4266-9412-21e527134865.png",
+    "storedFile": "e641632fd270.png",
+    "type": "image",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 221353,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/67e96b32c97f.png",
+    "reason": null,
+    "sourceUrl": "https://res.cloudinary.com/dz5shdupy/image/upload/v1761771736/4_qvxoax.png",
+    "storedFile": "67e96b32c97f.png",
+    "type": "image",
+    "via": [
+      "css-url",
+      "network"
+    ]
+  },
+  {
+    "bytes": 593164,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/eefa6be256ab.png",
+    "reason": null,
+    "sourceUrl": "https://res.cloudinary.com/dz5shdupy/image/upload/v1761771736/5_mp6dqi.png",
+    "storedFile": "eefa6be256ab.png",
+    "type": "image",
+    "via": [
+      "css-url",
+      "network"
+    ]
+  },
+  {
+    "bytes": 121435,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/039d17ac1578.png",
+    "reason": null,
+    "sourceUrl": "https://res.cloudinary.com/dz5shdupy/image/upload/v1761771736/6_kphg66.png",
+    "storedFile": "039d17ac1578.png",
+    "type": "image",
+    "via": [
+      "css-url"
+    ]
+  },
+  {
+    "bytes": 117573,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/b42cbc7366fe.png",
+    "reason": null,
+    "sourceUrl": "https://res.cloudinary.com/dz5shdupy/image/upload/v1761771736/7_clt5gp.png",
+    "storedFile": "b42cbc7366fe.png",
+    "type": "image",
+    "via": [
+      "css-url",
+      "network"
+    ]
+  },
+  {
+    "bytes": 84434,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/4d138f2089af.png",
+    "reason": null,
+    "sourceUrl": "https://s.w.org/images/wmark.png",
+    "storedFile": "4d138f2089af.png",
+    "type": "image",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 0,
+    "classification": "skipped",
+    "impact": "visual_missing",
+    "localPath": null,
+    "reason": "http_403",
+    "sourceUrl": "https://static.stackblitz.com/assets/favicon-new-512x512.png",
+    "storedFile": null,
+    "type": "image",
+    "via": [
+      "img[src]"
+    ]
+  },
+  {
+    "bytes": 3822,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/3c8af6206f09.ico",
+    "reason": null,
+    "sourceUrl": "https://testsprite.com/favicon.ico",
+    "storedFile": "3c8af6206f09.ico",
+    "type": "image",
+    "via": [
+      "img[src]"
+    ]
+  },
+  {
+    "bytes": 4286,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/8e19b0e065ad.ico",
+    "reason": null,
+    "sourceUrl": "https://webflow.com/favicon.ico",
+    "storedFile": "8e19b0e065ad.ico",
+    "type": "image",
+    "via": [
+      "img[src]"
+    ]
+  },
+  {
+    "bytes": 1267,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/svg/f48ed33b7354.svg",
+    "reason": null,
+    "sourceUrl": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50aa2_our-work_dialogue-icon.svg",
+    "storedFile": "f48ed33b7354.svg",
+    "type": "svg",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 1285,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/svg/501f1249a740.svg",
+    "reason": null,
+    "sourceUrl": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50aa5_our-work_solutions-icon.svg",
+    "storedFile": "501f1249a740.svg",
+    "type": "svg",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 792,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/svg/dbe8952d67d5.svg",
+    "reason": null,
+    "sourceUrl": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50aa8_our-work_design-icon.svg",
+    "storedFile": "dbe8952d67d5.svg",
+    "type": "svg",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 5323,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/svg/7413d7f7a6a8.svg",
+    "reason": null,
+    "sourceUrl": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50aad_our-work_partnership-icon.svg",
+    "storedFile": "7413d7f7a6a8.svg",
+    "type": "svg",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 769,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/svg/a57fc084a91c.svg",
+    "reason": null,
+    "sourceUrl": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50aae_our-work_timing-icon.svg",
+    "storedFile": "a57fc084a91c.svg",
+    "type": "svg",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 2489,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/svg/c5dee61a40a3.svg",
+    "reason": null,
+    "sourceUrl": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50ab4_additional-services_icon-domain.svg",
+    "storedFile": "c5dee61a40a3.svg",
+    "type": "svg",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 951,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/svg/5208ef546510.svg",
+    "reason": null,
+    "sourceUrl": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50ab5_our-work_scalability-icon.svg",
+    "storedFile": "5208ef546510.svg",
+    "type": "svg",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 1984,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/svg/8b3dd4522475.svg",
+    "reason": null,
+    "sourceUrl": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50ab8_icon-question.svg",
+    "storedFile": "8b3dd4522475.svg",
+    "type": "svg",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 1300,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/svg/f46e59fad19b.svg",
+    "reason": null,
+    "sourceUrl": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50ac7_frameworks_icon-finsweet.svg",
+    "storedFile": "f46e59fad19b.svg",
+    "type": "svg",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 412,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/svg/e808d5ad0f99.svg",
+    "reason": null,
+    "sourceUrl": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50acd_frameworks_icon-lumos.svg",
+    "storedFile": "e808d5ad0f99.svg",
+    "type": "svg",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 4843,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/svg/faca4e35f0f0.svg",
+    "reason": null,
+    "sourceUrl": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50aef_icon-resize.svg",
+    "storedFile": "faca4e35f0f0.svg",
+    "type": "svg",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 3985,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/c1b2946f2457.avif",
+    "reason": null,
+    "sourceUrl": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50af3_redesign_image.avif",
+    "storedFile": "c1b2946f2457.avif",
+    "type": "image",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 757,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/svg/f6785bc0b062.svg",
+    "reason": null,
+    "sourceUrl": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b0b_icon-search.svg",
+    "storedFile": "f6785bc0b062.svg",
+    "type": "svg",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 1254,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/svg/8d9d15ce853b.svg",
+    "reason": null,
+    "sourceUrl": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b0c_icon-copy.svg",
+    "storedFile": "8d9d15ce853b.svg",
+    "type": "svg",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 310,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/svg/d9a5a5dd67d9.svg",
+    "reason": null,
+    "sourceUrl": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b32_icon-cross.svg",
+    "storedFile": "d9a5a5dd67d9.svg",
+    "type": "svg",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 2654,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/svg/1160b8205d43.svg",
+    "reason": null,
+    "sourceUrl": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b34_additional-services_icon-admin.svg",
+    "storedFile": "1160b8205d43.svg",
+    "type": "svg",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 1620,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/svg/210eda0f7bd6.svg",
+    "reason": null,
+    "sourceUrl": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b35_additional-services_icon-ab.svg",
+    "storedFile": "210eda0f7bd6.svg",
+    "type": "svg",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 860,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/svg/6a95f23c3923.svg",
+    "reason": null,
+    "sourceUrl": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b37_additional-services_icon-analytics.svg",
+    "storedFile": "6a95f23c3923.svg",
+    "type": "svg",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 523,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/svg/4a1f0aa24cf2.svg",
+    "reason": null,
+    "sourceUrl": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b38_additional-services_icon-mail.svg",
+    "storedFile": "4a1f0aa24cf2.svg",
+    "type": "svg",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 833,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/svg/d5cd167d3bf6.svg",
+    "reason": null,
+    "sourceUrl": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b39_additional-services_icon-consulting.svg",
+    "storedFile": "d5cd167d3bf6.svg",
+    "type": "svg",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 754,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/svg/dfa31135b010.svg",
+    "reason": null,
+    "sourceUrl": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b3c_additional-services_icon-seo.svg",
+    "storedFile": "dfa31135b010.svg",
+    "type": "svg",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 1147,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/svg/f1f5283fd884.svg",
+    "reason": null,
+    "sourceUrl": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b3d_additional-services_icon-automation.svg",
+    "storedFile": "f1f5283fd884.svg",
+    "type": "svg",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 666,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/svg/3988d341ae0f.svg",
+    "reason": null,
+    "sourceUrl": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b3e_additional-services_icon-services.svg",
+    "storedFile": "3988d341ae0f.svg",
+    "type": "svg",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 400,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/svg/6d4ec8d95ccc.svg",
+    "reason": null,
+    "sourceUrl": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b63_icon-arrow.svg",
+    "storedFile": "6d4ec8d95ccc.svg",
+    "type": "svg",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 7322,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/5cf9451d7a17.avif",
+    "reason": null,
+    "sourceUrl": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b64_standarts_icon-law.avif",
+    "storedFile": "5cf9451d7a17.avif",
+    "type": "image",
+    "via": [
+      "img[src]",
+      "network"
+    ]
+  },
+  {
+    "bytes": 0,
+    "classification": "skipped",
+    "impact": "minor",
+    "localPath": null,
+    "reason": "http_403",
+    "sourceUrl": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b83_Aahav-logo-bottom.svg",
+    "storedFile": null,
+    "type": "svg",
+    "via": [
+      "img[src]"
+    ]
+  },
+  {
+    "bytes": 0,
+    "classification": "skipped",
+    "impact": "minor",
+    "localPath": null,
+    "reason": "http_403",
+    "sourceUrl": "https://wubflow-shield.nocodexport.dev/68f504943d16a1b0f7d50a9a/68f504943d16a1b0f7d50b85_Aahav-logo-top.svg",
+    "storedFile": null,
+    "type": "svg",
+    "via": [
+      "img[src]"
+    ]
+  },
+  {
+    "bytes": 115818,
+    "classification": "downloaded",
+    "impact": null,
+    "localPath": "/assets/cloned/images/633b3f972aa0.ico",
+    "reason": null,
+    "sourceUrl": "https://www.cursor.com/favicon.ico",
+    "storedFile": "633b3f972aa0.ico",
+    "type": "image",
+    "via": [
+      "img[src]"
+    ]
+  },
+  {
+    "bytes": 0,
+    "classification": "skipped",
+    "impact": "visual_missing",
+    "localPath": null,
+    "reason": "http_404",
+    "sourceUrl": "https://www.framer.com/images/favicons/favicon-196x196.png",
+    "storedFile": null,
+    "type": "image",
+    "via": [
+      "img[src]"
+    ]
+  }
+]

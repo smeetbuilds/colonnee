@@ -1,0 +1,1122 @@
+{
+  "candidates": [
+    {
+      "componentName": "CardGridSection",
+      "confidence": 0.87,
+      "dataModel": "cards",
+      "emissionStatus": "report-only",
+      "fallbackReason": "inventory-only pass; current generator still emits the measured subtree",
+      "id": "recipe-001",
+      "itemCount": 2,
+      "itemParentCid": "n62",
+      "kind": "card-grid",
+      "repeatedItems": [
+        {
+          "bbox": {
+            "height": 485.63,
+            "width": 374.53,
+            "x": 66.72,
+            "y": 1221.88
+          },
+          "cid": "n63",
+          "headingCount": 1,
+          "mediaCount": 3,
+          "tag": "div",
+          "textSample": "From the ground up We'll create a distinctive design that truly represe…"
+        },
+        {
+          "bbox": {
+            "height": 485.63,
+            "width": 749.09,
+            "x": 464.17,
+            "y": 1221.88
+          },
+          "cid": "n81",
+          "headingCount": 3,
+          "mediaCount": 4,
+          "tag": "div",
+          "textSample": "Building on your current design We'll transform your mockup/vison into…"
+        }
+      ],
+      "responsiveRegimes": [
+        {
+          "columns": 1,
+          "gapY": 13.56,
+          "layout": "stack",
+          "rootBox": {
+            "height": 1140.31,
+            "width": 375,
+            "x": 0,
+            "y": 1154.5
+          },
+          "rows": 2,
+          "viewport": 375,
+          "visibleItems": 2
+        },
+        {
+          "columns": 2,
+          "gapX": 14,
+          "layout": "block",
+          "rootBox": {
+            "height": 599.17,
+            "width": 768,
+            "x": 0,
+            "y": 1236.11
+          },
+          "rows": 1,
+          "viewport": 768,
+          "visibleItems": 2
+        },
+        {
+          "columns": 2,
+          "gapX": 22.92,
+          "layout": "block",
+          "rootBox": {
+            "height": 748.55,
+            "width": 1280,
+            "x": 0,
+            "y": 1020.09
+          },
+          "rows": 1,
+          "viewport": 1280,
+          "visibleItems": 2
+        },
+        {
+          "columns": 2,
+          "gapX": 27,
+          "layout": "block",
+          "rootBox": {
+            "height": 880.8,
+            "width": 1920,
+            "x": 0,
+            "y": 1339.19
+          },
+          "rows": 1,
+          "viewport": 1920,
+          "visibleItems": 2
+        }
+      ],
+      "risk": "low",
+      "rootCid": "n54",
+      "rootTag": "section",
+      "sectionId": "section-004",
+      "sectionRole": "section",
+      "signals": [
+        "2 repeated media cards",
+        "children form a grid/flex responsive layout",
+        "most cards include link/button affordances",
+        "most cards include title-like text"
+      ],
+      "sourceHints": [
+        "container-large",
+        "cooperation_1st-card-title",
+        "cooperation_2nd-card-title",
+        "cooperation_2rd-card-title",
+        "cooperation_card-1st",
+        "cooperation_card-2nd",
+        "cooperation_card-2nd_left",
+        "cooperation_card-3rd",
+        "padding-section-medium",
+        "section-heading-component",
+        "section_cooperation"
+      ]
+    },
+    {
+      "componentName": "CardGridSection",
+      "confidence": 0.87,
+      "dataModel": "cards",
+      "emissionStatus": "report-only",
+      "fallbackReason": "inventory-only pass; current generator still emits the measured subtree",
+      "id": "recipe-002",
+      "itemCount": 2,
+      "itemParentCid": "n126",
+      "kind": "card-grid",
+      "repeatedItems": [
+        {
+          "bbox": {
+            "height": 369.86,
+            "width": 561.81,
+            "x": 66.72,
+            "y": 1970.42
+          },
+          "cid": "n127",
+          "headingCount": 4,
+          "mediaCount": 2,
+          "tag": "div",
+          "textSample": "Lightning-fast performance PSI score 95 +"
+        },
+        {
+          "bbox": {
+            "height": 369.86,
+            "width": 561.81,
+            "x": 651.45,
+            "y": 1970.42
+          },
+          "cid": "n149",
+          "headingCount": 3,
+          "mediaCount": 4,
+          "tag": "div",
+          "textSample": "Projects secured by advanced cybersecurity. Comprehensive SEO optimizat…"
+        }
+      ],
+      "responsiveRegimes": [
+        {
+          "columns": 1,
+          "gapY": 13.56,
+          "layout": "stack",
+          "rootBox": {
+            "height": 767.05,
+            "width": 375,
+            "x": 0,
+            "y": 2294.81
+          },
+          "rows": 2,
+          "viewport": 375,
+          "visibleItems": 2
+        },
+        {
+          "columns": 2,
+          "gapX": 14,
+          "layout": "block",
+          "rootBox": {
+            "height": 539.72,
+            "width": 768,
+            "x": 0,
+            "y": 1835.28
+          },
+          "rows": 1,
+          "viewport": 768,
+          "visibleItems": 2
+        },
+        {
+          "columns": 2,
+          "gapX": 22.92,
+          "layout": "block",
+          "rootBox": {
+            "height": 632.78,
+            "width": 1280,
+            "x": 0,
+            "y": 1768.64
+          },
+          "rows": 1,
+          "viewport": 1280,
+          "visibleItems": 2
+        },
+        {
+          "columns": 2,
+          "gapX": 27,
+          "layout": "block",
+          "rootBox": {
+            "height": 745.16,
+            "width": 1920,
+            "x": 0,
+            "y": 2219.98
+          },
+          "rows": 1,
+          "viewport": 1920,
+          "visibleItems": 2
+        }
+      ],
+      "risk": "low",
+      "rootCid": "n118",
+      "rootTag": "section",
+      "sectionId": "section-005",
+      "sectionRole": "section",
+      "signals": [
+        "2 repeated media cards",
+        "children form a grid/flex responsive layout",
+        "most cards include link/button affordances",
+        "most cards include title-like text"
+      ],
+      "sourceHints": [
+        "container-large",
+        "padding-section-medium",
+        "section-heading-component",
+        "section_standarts",
+        "standarts_card",
+        "standarts_card-top-wrapper"
+      ]
+    },
+    {
+      "componentName": "FeatureGridSection",
+      "confidence": 1,
+      "dataModel": "features",
+      "emissionStatus": "report-only",
+      "fallbackReason": "inventory-only pass; current generator still emits the measured subtree",
+      "id": "recipe-003",
+      "itemCount": 6,
+      "itemParentCid": "n181",
+      "kind": "feature-grid",
+      "repeatedItems": [
+        {
+          "bbox": {
+            "height": 205.47,
+            "width": 366.89,
+            "x": 66.72,
+            "y": 2603.2
+          },
+          "cid": "n182",
+          "headingCount": 1,
+          "mediaCount": 1,
+          "tag": "div",
+          "textSample": "Tailored Solutions We create custom designs and functional solutions fo…"
+        },
+        {
+          "bbox": {
+            "height": 205.47,
+            "width": 366.91,
+            "x": 456.53,
+            "y": 2603.2
+          },
+          "cid": "n189",
+          "headingCount": 1,
+          "mediaCount": 1,
+          "tag": "div",
+          "textSample": "Enduring Design We focus on timeless design principles rather than shor…"
+        },
+        {
+          "bbox": {
+            "height": 205.47,
+            "width": 366.89,
+            "x": 846.36,
+            "y": 2603.2
+          },
+          "cid": "n196",
+          "headingCount": 1,
+          "mediaCount": 1,
+          "tag": "div",
+          "textSample": "Transparent Communication Open and honest dialogue is at the heart of o…"
+        },
+        {
+          "bbox": {
+            "height": 205.47,
+            "width": 366.89,
+            "x": 66.72,
+            "y": 2831.59
+          },
+          "cid": "n203",
+          "headingCount": 1,
+          "mediaCount": 1,
+          "tag": "div",
+          "textSample": "Adaptive Timelines We allocate the right amount of time for each projec…"
+        },
+        {
+          "bbox": {
+            "height": 205.47,
+            "width": 366.91,
+            "x": 456.53,
+            "y": 2831.59
+          },
+          "cid": "n210",
+          "headingCount": 1,
+          "mediaCount": 1,
+          "tag": "div",
+          "textSample": "Long-Term Collaboration Many clients choose to partner with us over the…"
+        },
+        {
+          "bbox": {
+            "height": 205.47,
+            "width": 366.89,
+            "x": 846.36,
+            "y": 2831.59
+          },
+          "cid": "n217",
+          "headingCount": 1,
+          "mediaCount": 1,
+          "tag": "div",
+          "textSample": "Future-Ready & Scalable Our websites are built with growth in mind. Fro…"
+        }
+      ],
+      "responsiveRegimes": [
+        {
+          "columns": 1,
+          "gapY": 13.56,
+          "layout": "stack",
+          "rootBox": {
+            "height": 1222.97,
+            "width": 375,
+            "x": 0,
+            "y": 3061.86
+          },
+          "rows": 6,
+          "viewport": 375,
+          "visibleItems": 6
+        },
+        {
+          "columns": 2,
+          "gapX": 14,
+          "gapY": 14,
+          "layout": "block",
+          "rootBox": {
+            "height": 769.73,
+            "width": 768,
+            "x": 0,
+            "y": 2375
+          },
+          "rows": 3,
+          "viewport": 768,
+          "visibleItems": 6
+        },
+        {
+          "columns": 3,
+          "gapX": 22.92,
+          "gapY": 22.92,
+          "layout": "block",
+          "rootBox": {
+            "height": 696.78,
+            "width": 1280,
+            "x": 0,
+            "y": 2401.42
+          },
+          "rows": 2,
+          "viewport": 1280,
+          "visibleItems": 6
+        },
+        {
+          "columns": 3,
+          "gapX": 27,
+          "gapY": 27,
+          "layout": "block",
+          "rootBox": {
+            "height": 820.53,
+            "width": 1920,
+            "x": 0,
+            "y": 2965.14
+          },
+          "rows": 2,
+          "viewport": 1920,
+          "visibleItems": 6
+        }
+      ],
+      "risk": "low",
+      "rootCid": "n174",
+      "rootTag": "section",
+      "sectionId": "section-006",
+      "sectionRole": "section",
+      "signals": [
+        "6 repeated title/body cards",
+        "children form a grid/flex responsive layout",
+        "most feature cards include media/icon content",
+        "most feature cards have card surfaces",
+        "section copy/source context is feature-like"
+      ],
+      "sourceHints": [
+        "container-large",
+        "our-work_card",
+        "our-work_title-card",
+        "padding-section-medium",
+        "section-heading-component",
+        "section_our-work"
+      ]
+    },
+    {
+      "componentName": "GalleryShowcaseSection",
+      "confidence": 0.9,
+      "emissionStatus": "report-only",
+      "fallbackReason": "inventory-only pass; current generator still emits the measured subtree",
+      "id": "recipe-004",
+      "itemCount": 6,
+      "itemParentCid": "n232",
+      "kind": "gallery-showcase",
+      "repeatedItems": [
+        {
+          "bbox": {
+            "height": 490.72,
+            "width": 366.89,
+            "x": 66.72,
+            "y": 3299.98
+          },
+          "cid": "n233",
+          "headingCount": 1,
+          "mediaCount": 1,
+          "tag": "div",
+          "textSample": "Landing page Crafting high-converting landing pages with modern design…"
+        },
+        {
+          "bbox": {
+            "height": 490.72,
+            "width": 366.91,
+            "x": 456.53,
+            "y": 3299.98
+          },
+          "cid": "n244",
+          "headingCount": 1,
+          "mediaCount": 2,
+          "tag": "div",
+          "textSample": "Full-Stack Solutions We engineer complete digital solutions from code t…"
+        },
+        {
+          "bbox": {
+            "height": 490.72,
+            "width": 366.89,
+            "x": 846.36,
+            "y": 3299.98
+          },
+          "cid": "n263",
+          "headingCount": 1,
+          "mediaCount": 1,
+          "tag": "div",
+          "textSample": "AI Automation We build AI agents and automations that save hours and sc…"
+        },
+        {
+          "bbox": {
+            "height": 490.72,
+            "width": 366.89,
+            "x": 66.72,
+            "y": 3813.63
+          },
+          "cid": "n335",
+          "headingCount": 2,
+          "mediaCount": 0,
+          "tag": "div",
+          "textSample": "Cyber Security We secure your stack with audits, hardening, and continu…"
+        },
+        {
+          "bbox": {
+            "height": 490.72,
+            "width": 366.91,
+            "x": 456.53,
+            "y": 3813.63
+          },
+          "cid": "n376",
+          "headingCount": 1,
+          "mediaCount": 7,
+          "tag": "div",
+          "textSample": "E-commerce Development We build fast, secure, and scalable online store…"
+        },
+        {
+          "bbox": {
+            "height": 490.72,
+            "width": 366.89,
+            "x": 846.36,
+            "y": 3813.63
+          },
+          "cid": "n406",
+          "headingCount": 4,
+          "mediaCount": 0,
+          "tag": "div",
+          "textSample": "Digital Marketing We drive growth with SEO, paid ads, and conversion‑fo…"
+        }
+      ],
+      "responsiveRegimes": [
+        {
+          "columns": 1,
+          "gapY": 13.57,
+          "layout": "stack",
+          "rootBox": {
+            "height": 2657.72,
+            "width": 375,
+            "x": 0,
+            "y": 4284.83
+          },
+          "rows": 6,
+          "viewport": 375,
+          "visibleItems": 6
+        },
+        {
+          "columns": 3,
+          "gapX": 14,
+          "gapY": 14.01,
+          "layout": "block",
+          "rootBox": {
+            "height": 1004.77,
+            "width": 768,
+            "x": 0,
+            "y": 3144.73
+          },
+          "rows": 2,
+          "viewport": 768,
+          "visibleItems": 6
+        },
+        {
+          "columns": 3,
+          "gapX": 22.92,
+          "gapY": 22.93,
+          "layout": "block",
+          "rootBox": {
+            "height": 1267.28,
+            "width": 1280,
+            "x": 0,
+            "y": 3098.2
+          },
+          "rows": 2,
+          "viewport": 1280,
+          "visibleItems": 6
+        },
+        {
+          "columns": 3,
+          "gapX": 27,
+          "gapY": 27,
+          "layout": "block",
+          "rootBox": {
+            "height": 1492.16,
+            "width": 1920,
+            "x": 0,
+            "y": 3785.67
+          },
+          "rows": 2,
+          "viewport": 1920,
+          "visibleItems": 6
+        }
+      ],
+      "risk": "low",
+      "rootCid": "n224",
+      "rootTag": "section",
+      "sectionId": "section-007",
+      "sectionRole": "section",
+      "signals": [
+        "6 repeated testimonial/gallery items",
+        "source text/classes identify a testimonial or horizontal story strip",
+        "most gallery items include media",
+        "copy matches testimonial/social-proof language"
+      ],
+      "sourceHints": [
+        "container-large",
+        "databases_images-grid",
+        "marketing_cards",
+        "padding-section-medium",
+        "section-heading-component",
+        "section_services",
+        "security_bar-container",
+        "security_grid",
+        "services_card",
+        "site_left-card",
+        "site_right-card",
+        "site_top-card-inner"
+      ]
+    },
+    {
+      "componentName": "LogoCloudSection",
+      "confidence": 0.97,
+      "dataModel": "logos",
+      "emissionStatus": "report-only",
+      "fallbackReason": "inventory-only pass; current generator still emits the measured subtree",
+      "id": "recipe-005",
+      "itemCount": 6,
+      "itemParentCid": "n399",
+      "kind": "logo-cloud",
+      "repeatedItems": [
+        {
+          "bbox": {
+            "height": 84.09,
+            "width": 84.09,
+            "x": 502.38,
+            "y": 4109.38
+          },
+          "cid": "n400",
+          "headingCount": 0,
+          "mediaCount": 1,
+          "tag": "img",
+          "textSample": ""
+        },
+        {
+          "bbox": {
+            "height": 84.11,
+            "width": 84.11,
+            "x": 597.92,
+            "y": 4109.38
+          },
+          "cid": "n401",
+          "headingCount": 0,
+          "mediaCount": 1,
+          "tag": "img",
+          "textSample": ""
+        },
+        {
+          "bbox": {
+            "height": 84.09,
+            "width": 84.09,
+            "x": 693.48,
+            "y": 4109.38
+          },
+          "cid": "n402",
+          "headingCount": 0,
+          "mediaCount": 1,
+          "tag": "img",
+          "textSample": ""
+        },
+        {
+          "bbox": {
+            "height": 84.09,
+            "width": 84.09,
+            "x": 502.38,
+            "y": 4204.94
+          },
+          "cid": "n403",
+          "headingCount": 0,
+          "mediaCount": 1,
+          "tag": "img",
+          "textSample": ""
+        },
+        {
+          "bbox": {
+            "height": 84.11,
+            "width": 84.11,
+            "x": 597.92,
+            "y": 4204.94
+          },
+          "cid": "n404",
+          "headingCount": 0,
+          "mediaCount": 1,
+          "tag": "img",
+          "textSample": ""
+        },
+        {
+          "bbox": {
+            "height": 84.09,
+            "width": 84.09,
+            "x": 693.48,
+            "y": 4204.94
+          },
+          "cid": "n405",
+          "headingCount": 0,
+          "mediaCount": 1,
+          "tag": "img",
+          "textSample": ""
+        }
+      ],
+      "responsiveRegimes": [
+        {
+          "columns": 3,
+          "gapX": 6.78,
+          "gapY": 6.79,
+          "layout": "block",
+          "rootBox": {
+            "height": 2657.72,
+            "width": 375,
+            "x": 0,
+            "y": 4284.83
+          },
+          "rows": 2,
+          "viewport": 375,
+          "visibleItems": 6
+        },
+        {
+          "columns": 3,
+          "gapX": 7,
+          "gapY": 7,
+          "layout": "block",
+          "rootBox": {
+            "height": 1004.77,
+            "width": 768,
+            "x": 0,
+            "y": 3144.73
+          },
+          "rows": 2,
+          "viewport": 768,
+          "visibleItems": 6
+        },
+        {
+          "columns": 3,
+          "gapX": 11.45,
+          "gapY": 11.45,
+          "layout": "block",
+          "rootBox": {
+            "height": 1267.28,
+            "width": 1280,
+            "x": 0,
+            "y": 3098.2
+          },
+          "rows": 2,
+          "viewport": 1280,
+          "visibleItems": 6
+        },
+        {
+          "columns": 3,
+          "gapX": 13.5,
+          "gapY": 13.5,
+          "layout": "block",
+          "rootBox": {
+            "height": 1492.16,
+            "width": 1920,
+            "x": 0,
+            "y": 3785.67
+          },
+          "rows": 2,
+          "viewport": 1920,
+          "visibleItems": 6
+        }
+      ],
+      "risk": "low",
+      "rootCid": "n224",
+      "rootTag": "section",
+      "sectionId": "section-007",
+      "sectionRole": "section",
+      "signals": [
+        "6 repeated media-light children",
+        "item parent behaves like grid/flex/wrapped row",
+        "logo item boxes stay small"
+      ],
+      "sourceHints": [
+        "container-large",
+        "databases_images-grid",
+        "marketing_cards",
+        "padding-section-medium",
+        "section-heading-component",
+        "section_services",
+        "security_bar-container",
+        "security_grid",
+        "services_card",
+        "site_left-card",
+        "site_right-card",
+        "site_top-card-inner"
+      ]
+    },
+    {
+      "componentName": "CardGridSection",
+      "confidence": 0.82,
+      "dataModel": "cards",
+      "emissionStatus": "report-only",
+      "fallbackReason": "inventory-only pass; current generator still emits the measured subtree",
+      "id": "recipe-006",
+      "itemCount": 2,
+      "itemParentCid": "n531",
+      "kind": "card-grid",
+      "repeatedItems": [
+        {
+          "bbox": {
+            "height": 269.02,
+            "width": 561.81,
+            "x": 66.72,
+            "y": 5546.39
+          },
+          "cid": "n532",
+          "headingCount": 1,
+          "mediaCount": 1,
+          "tag": "div",
+          "textSample": "ClientFirst by Finsweet A trusted standard for fast, consistent website…"
+        },
+        {
+          "bbox": {
+            "height": 269.02,
+            "width": 561.81,
+            "x": 651.45,
+            "y": 5546.39
+          },
+          "cid": "n541",
+          "headingCount": 1,
+          "mediaCount": 1,
+          "tag": "div",
+          "textSample": "Lumos by Timothy Ricks Flexible patterns for rapid theming and componen…"
+        }
+      ],
+      "responsiveRegimes": [
+        {
+          "columns": 1,
+          "gapY": 13.56,
+          "layout": "stack",
+          "rootBox": {
+            "height": 507.34,
+            "width": 375,
+            "x": 0,
+            "y": 7422.28
+          },
+          "rows": 2,
+          "viewport": 375,
+          "visibleItems": 2
+        },
+        {
+          "columns": 2,
+          "gapX": 14,
+          "layout": "block",
+          "rootBox": {
+            "height": 410.91,
+            "width": 768,
+            "x": 0,
+            "y": 5148.89
+          },
+          "rows": 1,
+          "viewport": 768,
+          "visibleItems": 2
+        },
+        {
+          "columns": 2,
+          "gapX": 22.92,
+          "layout": "block",
+          "rootBox": {
+            "height": 531.94,
+            "width": 1280,
+            "x": 0,
+            "y": 5344.61
+          },
+          "rows": 1,
+          "viewport": 1280,
+          "visibleItems": 2
+        },
+        {
+          "columns": 2,
+          "gapX": 27,
+          "layout": "block",
+          "rootBox": {
+            "height": 626.38,
+            "width": 1920,
+            "x": 0,
+            "y": 6430.2
+          },
+          "rows": 1,
+          "viewport": 1920,
+          "visibleItems": 2
+        }
+      ],
+      "risk": "medium",
+      "rootCid": "n524",
+      "rootTag": "section",
+      "sectionId": "section-010",
+      "sectionRole": "section",
+      "signals": [
+        "2 repeated media cards",
+        "children form a grid/flex responsive layout",
+        "most cards include title-like text"
+      ],
+      "sourceHints": [
+        "container-large",
+        "frameworks_card",
+        "padding-section-medium",
+        "section-heading-component",
+        "section_frameworks"
+      ]
+    },
+    {
+      "componentName": "FeatureGridSection",
+      "confidence": 0.95,
+      "dataModel": "features",
+      "emissionStatus": "report-only",
+      "fallbackReason": "inventory-only pass; current generator still emits the measured subtree",
+      "id": "recipe-007",
+      "itemCount": 4,
+      "itemParentCid": "n565",
+      "kind": "feature-grid",
+      "repeatedItems": [
+        {
+          "bbox": {
+            "height": 130.67,
+            "width": 388.17,
+            "x": -92.78,
+            "y": 6319.83
+          },
+          "cid": "n569",
+          "headingCount": 1,
+          "mediaCount": 1,
+          "tag": "div",
+          "textSample": "Windsurf AI-powered IDE for seamless development"
+        },
+        {
+          "bbox": {
+            "height": 130.67,
+            "width": 418.73,
+            "x": 318.32,
+            "y": 6319.83
+          },
+          "cid": "n576",
+          "headingCount": 1,
+          "mediaCount": 1,
+          "tag": "div",
+          "textSample": "Replit Build, share, and ship software collaboratively"
+        },
+        {
+          "bbox": {
+            "height": 130.67,
+            "width": 388.17,
+            "x": 759.97,
+            "y": 6319.83
+          },
+          "cid": "n583",
+          "headingCount": 1,
+          "mediaCount": 1,
+          "tag": "div",
+          "textSample": "Lovable Build full-stack applications with AI assistance"
+        },
+        {
+          "bbox": {
+            "height": 130.67,
+            "width": 418.73,
+            "x": 1171.07,
+            "y": 6319.83
+          },
+          "cid": "n590",
+          "headingCount": 1,
+          "mediaCount": 1,
+          "tag": "div",
+          "textSample": "Bolt Prompt, run, edit, and deploy full-stack apps"
+        }
+      ],
+      "responsiveRegimes": [
+        {
+          "columns": 2,
+          "gapX": 13.56,
+          "layout": "block",
+          "rootBox": {
+            "height": 387.59,
+            "width": 375,
+            "x": 0,
+            "y": 7929.63
+          },
+          "rows": 1,
+          "viewport": 375,
+          "visibleItems": 2
+        },
+        {
+          "columns": 2,
+          "gapX": 14,
+          "layout": "block",
+          "rootBox": {
+            "height": 519.77,
+            "width": 768,
+            "x": 0,
+            "y": 5559.8
+          },
+          "rows": 1,
+          "viewport": 768,
+          "visibleItems": 2
+        },
+        {
+          "columns": 4,
+          "gapX": 22.93,
+          "layout": "block",
+          "rootBox": {
+            "height": 635.09,
+            "width": 1280,
+            "x": 0,
+            "y": 5876.55
+          },
+          "rows": 1,
+          "viewport": 1280,
+          "visibleItems": 4
+        },
+        {
+          "columns": 4,
+          "gapX": 27,
+          "layout": "block",
+          "rootBox": {
+            "height": 747.86,
+            "width": 1920,
+            "x": 0,
+            "y": 7056.58
+          },
+          "rows": 1,
+          "viewport": 1920,
+          "visibleItems": 4
+        }
+      ],
+      "risk": "low",
+      "rootCid": "n550",
+      "rootTag": "section",
+      "sectionId": "section-011",
+      "sectionRole": "section",
+      "signals": [
+        "4 repeated title/body cards",
+        "children form a grid/flex responsive layout",
+        "most feature cards include media/icon content",
+        "most feature cards have card surfaces"
+      ],
+      "sourceHints": [
+        "container-large",
+        "padding-section-medium",
+        "section-heading-component",
+        "section_skills",
+        "skills_card",
+        "skills_card-text"
+      ]
+    },
+    {
+      "componentName": "CtaBandSection",
+      "confidence": 0.7,
+      "emissionStatus": "report-only",
+      "fallbackReason": "inventory-only pass; current generator still emits the measured subtree",
+      "id": "recipe-008",
+      "kind": "cta-band",
+      "responsiveRegimes": [
+        {
+          "layout": "block",
+          "rootBox": {
+            "height": 856.45,
+            "width": 375,
+            "x": 0,
+            "y": 10224.11
+          },
+          "viewport": 375
+        },
+        {
+          "layout": "block",
+          "rootBox": {
+            "height": 715.2,
+            "width": 768,
+            "x": 0,
+            "y": 8325.92
+          },
+          "viewport": 768
+        },
+        {
+          "layout": "block",
+          "rootBox": {
+            "height": 853.8,
+            "width": 1280,
+            "x": 0,
+            "y": 9047.95
+          },
+          "viewport": 1280
+        },
+        {
+          "layout": "block",
+          "rootBox": {
+            "height": 1004.78,
+            "width": 1920,
+            "x": 0,
+            "y": 10792.33
+          },
+          "viewport": 1920
+        }
+      ],
+      "risk": "high",
+      "rootCid": "n980",
+      "rootTag": "section",
+      "sectionId": "section-015",
+      "sectionRole": "contact",
+      "signals": [
+        "1 heading-like node(s) and 1 button-like CTA(s)",
+        "copy contains CTA language"
+      ],
+      "sourceHints": [
+        "container-large",
+        "form_inputs-grid",
+        "padding-section-medium",
+        "section-heading-component",
+        "section_form"
+      ]
+    }
+  ],
+  "canonicalViewport": 1280,
+  "sampledViewports": [
+    375,
+    768,
+    1280,
+    1920
+  ],
+  "sourceUrl": "https://www.aahavlabs.in/",
+  "summary": {
+    "byKind": {
+      "card-grid": 3,
+      "cta-band": 1,
+      "feature-grid": 2,
+      "gallery-showcase": 1,
+      "logo-cloud": 1
+    },
+    "catalogPatterns": [],
+    "highConfidence": 7,
+    "templateReadyKinds": [
+      "logo-cloud",
+      "feature-grid",
+      "card-grid",
+      "product-grid",
+      "cta-band"
+    ],
+    "totalCandidates": 8
+  },
+  "version": 1,
+  "viewports": [
+    375,
+    768,
+    1280,
+    1920
+  ]
+}
