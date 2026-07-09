@@ -18,17 +18,17 @@ import Footer from "./sections/footer";
 export default function Page() {
   return (
     <>
-      <div className="block" data-cid="n1">
+      <div className="block">
         {" "}
-        <div className="block" data-cid="n2">
+        <div className="block">
           {" "}
         </div>
         <Header />
       </div>
       {" "}
-      <div className="block" data-cid="n22">
-        <div className="block" data-cid="n23" role="list">
-          <div className="block" data-cid="n24" role="listitem">
+      <div className="block">
+        <div className="block" role="list">
+          <div className="block" role="listitem">
             {" "}
           </div>
           {" "}
@@ -36,10 +36,10 @@ export default function Page() {
         {" "}
       </div>
       {" "}
-      <div className="h-0 block fixed inset-x-0 z-950 mt-22.5 max-md:mt-[5.3125rem] md:max-lg:mt-[5.1875rem] 2xl:mt-26.5" data-cid="n25">
-        <div className="block px-[57.3px] max-md:px-[0.85rem] md:max-lg:px-7 2xl:px-[67.5px]" data-cid="n26">
-          <div className="flex max-w-[71.6625rem] mx-auto flex-col max-md:max-w-[63.5875rem] md:max-lg:max-w-262.5 2xl:max-w-337.5" data-cid="n27">
-            <div className="flex justify-end items-start" data-cid="n28">
+      <div className="h-0 block fixed inset-x-0 z-950 mt-22.5 max-md:mt-[5.3125rem] md:max-lg:mt-[5.1875rem] 2xl:mt-26.5">
+        <div className="block px-[57.3px] max-md:px-[0.85rem] md:max-lg:px-7 2xl:px-[67.5px]">
+          <div className="flex max-w-[71.6625rem] mx-auto flex-col max-md:max-w-[63.5875rem] md:max-lg:max-w-262.5 2xl:max-w-337.5">
+            <div className="flex justify-end items-start">
               {" "}
             </div>
             {" "}
@@ -49,7 +49,7 @@ export default function Page() {
         {" "}
       </div>
       {" "}
-      <main className="block relative" data-cid="n29">
+      <main className="block relative">
         <HeroSection />
         <ModernWebsitesSaasSection />
         <VisionToRealitySection />

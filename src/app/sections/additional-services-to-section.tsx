@@ -1,5 +1,5 @@
 import MediaTile, { type MediaTileData } from "../components/media-tile";
-import { MediaTile_cids } from "../_cids";
+import { MediaTile_meta } from "../ditto-meta";
 import { MediaTile_styles } from "../_styles";
 const MediaTile_data: MediaTileData[] = [
     { text: "Domain & DNS setup", alt: "Icon — domain & DNS setup", imgSrc: "/assets/cloned/svg/c5dee61a40a3.svg" },
@@ -15,23 +15,23 @@ const MediaTile_data: MediaTileData[] = [
 /** Additional Services To section. */
 export default function AdditionalServicesToSection({ mediaTileData = MediaTile_data } = {}) {
   return (
-    <section className="block" data-cid="n443" id="additional-services">
-      <div className="block py-[61.1px] px-[57.3px] max-md:py-[40.7px] max-md:px-[0.85rem] md:max-lg:py-14 md:max-lg:px-7 2xl:py-18 2xl:px-[67.5px]" data-cid="n444">
-        <div className="flex max-w-[71.6625rem] mx-auto flex-col max-md:max-w-[63.5875rem] md:max-lg:max-w-262.5 2xl:max-w-337.5" data-cid="n445">
-          <div className="flex justify-center items-center gap-[15.3px] max-md:gap-[0.85rem] md:max-lg:gap-3.5 2xl:gap-4.5" data-cid="n446">
-            <h2 className="block font-semibold whitespace-nowrap text-nowrap max-lg:text-sm max-md:leading-[1rem] md:max-lg:leading-[1.0625rem]" data-cid="n447" data-component="heading">
+    <section className="block" id="additional-services">
+      <div className="block py-[61.1px] px-[57.3px] max-md:py-[40.7px] max-md:px-[0.85rem] md:max-lg:py-14 md:max-lg:px-7 2xl:py-18 2xl:px-[67.5px]">
+        <div className="flex max-w-[71.6625rem] mx-auto flex-col max-md:max-w-[63.5875rem] md:max-lg:max-w-262.5 2xl:max-w-337.5">
+          <div className="flex justify-center items-center gap-[15.3px] max-md:gap-[0.85rem] md:max-lg:gap-3.5 2xl:gap-4.5">
+            <h2 className="block font-semibold whitespace-nowrap text-nowrap max-lg:text-sm max-md:leading-[1rem] md:max-lg:leading-[1.0625rem]" data-component="heading">
               Additional services to accelerate your growth
             </h2>
             {" "}
-            <div className="w-full h-px block" style={{ backgroundImage: "linear-gradient(270deg, var(--background), var(--clr-1))" }} data-cid="n448" />
+            <div className="w-full h-px block" style={{ backgroundImage: "linear-gradient(270deg, var(--background), var(--clr-1))" }} />
             {" "}
           </div>
           {" "}
-          <div className="block pt-[122.3px] max-md:pt-[40.7px] md:max-lg:pt-21 2xl:pt-36" data-cid="n449" />
+          <div className="block pt-[122.3px] max-md:pt-[40.7px] md:max-lg:pt-21 2xl:pt-36" />
           {" "}
-          <div className="block max-md:-mx-[0.85rem] max-md:overflow-x-auto max-md:overflow-y-hidden" data-cid="n450">
-            <div className="grid gap-[1.4375rem] [grid-auto-columns:1fr] font-semibold grid-cols-3 max-md:pl-[0.85rem] max-md:grid-cols-[334.297px_334.297px_334.297px_334.297px_334.297px_334.297px_334.297px_334.297px_334.297px] max-md:gap-[initial] md:max-lg:gap-3.5 md:max-lg:grid-cols-2 2xl:gap-[1.6875rem]" data-cid="n451">
-              {mediaTileData.map((d, i) => <MediaTile key={i} d={d} cids={MediaTile_cids[i]} styles={MediaTile_styles[i]} />)}
+          <div className="block max-md:-mx-[0.85rem] max-md:overflow-x-auto max-md:overflow-y-hidden">
+            <div className="grid gap-[1.4375rem] [grid-auto-columns:1fr] font-semibold grid-cols-3 max-md:pl-[0.85rem] max-md:grid-cols-[334.297px_334.297px_334.297px_334.297px_334.297px_334.297px_334.297px_334.297px_334.297px] max-md:gap-[initial] md:max-lg:gap-3.5 md:max-lg:grid-cols-2 2xl:gap-[1.6875rem]">
+              {mediaTileData.map((d, i) => <MediaTile key={i} d={d} meta={MediaTile_meta[i]} styles={MediaTile_styles[i]} />)}
               {" "}
             </div>
             {" "}
