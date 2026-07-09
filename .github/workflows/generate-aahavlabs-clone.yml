@@ -42,21 +42,33 @@ jobs:
         working-directory: /tmp/ditto.site
         run: npm run clone -- https://aahavlabs.in --out=/tmp/aahavlabs-output
 
-      - name: Flatten generated Next.js app into repository root
+      - name: Flatten deliverable Next.js app into repository root
         run: |
           set -euo pipefail
 
-          APP_DIR="$(find /tmp/aahavlabs-output -type f -name package.json -path '*/app/package.json' -print -quit | xargs -r dirname)"
+          APP_DIR="$(find /tmp/aahavlabs-output -type f -name package.json -path '*/app/package.json' ! -path '*/.clone/*' -print -quit | xargs -r dirname)"
           if [ -z "$APP_DIR" ]; then
-            echo "Could not find generated Next.js app folder."
-            find /tmp/aahavlabs-output -maxdepth 5 -print || true
+            echo "Could not find clean deliverable Next.js app folder outside .clone artifacts."
+            find /tmp/aahavlabs-output -maxdepth 6 -type f -name package.json -print || true
             exit 1
           fi
 
-          echo "Generated app found at: $APP_DIR"
+          case "$APP_DIR" in
+            */.clone/*)
+              echo "Refusing to publish validation artifact app: $APP_DIR"
+              exit 1
+              ;;
+          esac
+
+          echo "Deliverable app found at: $APP_DIR"
 
           mkdir -p /tmp/flattened-aahavlabs
           cp -a "$APP_DIR"/. /tmp/flattened-aahavlabs/
+
+          if grep -R "data-cid=" /tmp/flattened-aahavlabs/src /tmp/flattened-aahavlabs/preview.html 2>/dev/null; then
+            echo "Refusing to publish output that still contains validation-only data-cid attributes."
+            exit 1
+          fi
 
           rm -rf generated-aahavlabs .next out dist node_modules
           rm -rf src public AGENTS.md ARCHITECTURE.md next-env.d.ts next.config.mjs package.json package-lock.json postcss.config.mjs preview.html tsconfig.json
@@ -73,5 +85,5 @@ jobs:
             echo "No changes generated."
             exit 0
           fi
-          git commit -m "Generate root-level Aahav Labs app [skip clone-generation]"
+          git commit -m "Generate deliverable Aahav Labs app [skip clone-generation]"
           git push
